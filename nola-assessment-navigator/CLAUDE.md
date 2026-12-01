@@ -656,6 +656,11 @@ Webby winners) are listed in `docs/design-references.md`. One page, top to botto
 - **Disclosure banner** (not an official government tool, not advice, confirm with the Assessor), always first, with a
   "How to tell" panel pointing to the official sites.
   The site doesn't call itself a student project (owner's request, Nov. 18); it still says it isn't official.
+- **Visual style (Dec. 1, owner's request): modeled on X.com's look, not its brand.** White / pure-black
+  surfaces, hairline dividers instead of shadows, the system sans-serif stack (no web fonts), bold headings, pill
+  buttons (black-on-white, white-on-black), one blue accent used only in accessible shades (#1570c2 on white,
+  #1d9bf0 on black), tab-style underlines for the active menu item and dashboard section. The theme layer is the
+  last block of `style.css`; chart colors keep their validated palette. No X logo, name or assets.
 - **Sticky nav:** brand, links to Ask / How it works / Data & sources / Limits (the current section is highlighted),
   and a light/dark switch (remembered per browser in `localStorage`, wrapped in try/catch).
 - **Hero:** tagline, the **Find your property** box (`#find`, street suggestions from `#streets`), two example

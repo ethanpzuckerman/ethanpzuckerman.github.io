@@ -19,8 +19,8 @@ def main(out):
     body = re.search(r"<body>(.*?)\s*<script src=\"kb\.js[^\"]*\">", html, re.S).group(1)
     title = re.search(r"<title>(.*?)</title>", html).group(1)
     # The page preloads its font stylesheet; the artifact links the same URL as a plain stylesheet.
-    font_url = re.search(r'href="(https://fonts.googleapis.com/css2[^"]+)"', html).group(1)
-    fonts = f'<link href="{font_url}" rel="stylesheet" />'
+    m = re.search(r'href="(https://fonts.googleapis.com/css2[^"]+)"', html)
+    fonts = f'<link href="{m.group(1)}" rel="stylesheet" />' if m else ""
     css = (ROOT / "style.css").read_text()
     js = "".join(f"<script>\n{(ROOT / s).read_text()}\n</script>\n" for s in SCRIPTS)
     page = (f"<title>{title}</title>\n<meta name=\"claude:viewport-fit-sides\" content=\"cover\">\n{fonts}\n"
