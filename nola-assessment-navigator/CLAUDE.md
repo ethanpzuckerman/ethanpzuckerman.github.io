@@ -666,7 +666,7 @@ Webby winners) are listed in `docs/design-references.md`. One page, top to botto
   shows. A search from the top box lands on the dashboard after the pick; an address typed in the chat stays in
   the chat (the Selected bar has "Open dashboard ↑").
 - **Navigation:** the top menu follows the page order (Search · My property · Ask · How it works · Data & sources ·
-  Limits; "My property" appears once a property is picked). The dashboard has a sticky section bar (Map · Tax
+  Limits; "My property" appears once a property is picked). The dashboard has a sticky section bar (Assessment · Map · Tax
   history · Where it goes · Neighborhood · ZIP trend · Similar homes · Compare · Ask about it) that highlights the
   section in view, and a "Top" button appears after the first screen. Leaflet's layers are contained
   (`isolation: isolate`) so the sticky bars stay above the map.
@@ -682,7 +682,13 @@ Webby winners) are listed in `docs/design-references.md`. One page, top to botto
   (`#p=<parcel id>`), `/` to ask and Ctrl/Cmd+K to search, short confirmations ("toasts") and a "Latest answer"
   button.
 - **Property dashboard (`#dash`, `dash.js`, Nov. 18):** appears below the chat once a property is selected, with a
-  "My property" nav link. Tiles:
+  "My property" nav link. Tiles, in order:
+  - **Your assessment (first, the site's main purpose; owner's request, Dec. 1):** market value (land and
+    buildings) → × the assessment ratio that fits (`ratioRule`) → assessed value → − exemptions → taxable value →
+    × mills → recorded 2026 tax, with "checks to the cent" only when the re-derived tax matches within $1
+    (`NolaProperty.assessment`). Chips for homestead, freeze and the ratio rule; what the 2027 roll changes; the
+    live appeal status (`NavigatorBot.appealStatus`) with "Explain my assessment" and "How to appeal", which ask
+    the chat.
   - **Location and neighbors:** Leaflet 1.9.4 (cdnjs, loaded on first use) on OpenStreetMap tiles; this parcel,
     the recommended similar parcels, and other parcels within 350 m. Falls back to Google Maps / OSM links when
     the library or tiles are blocked (offline file, some embeds).
@@ -747,7 +753,7 @@ exactly as before.
 - `node tests/final_eval.js`: 32 end-to-end browser checks (demo trio, combined flows, guardrails, AI mock, phone with
   no sideways scrolling); pass a URL to test the public site
 - `node tests/owner_questions.js`: the 25 real-world owner questions (25/25); then `python3 tests/owner_report.py`
-- `node tests/dashboard_eval.js`: 20 dashboard checks (incl. the panel's mini map / chart and an unlocated parcel) (map, three charts, neighborhood, similar, compare, bills,
+- `node tests/dashboard_eval.js`: 22 dashboard checks (the Assessment tile first) (incl. the panel's mini map / chart and an unlocated parcel) (map, three charts, neighborhood, similar, compare, bills,
   collapsed answers, the neighborhood and official-bill answers)
 - Audit (`docs/audit.md`): Lighthouse 12.6 and axe-core 4.10; keep accessibility at 100 and axe at 0 violations
 

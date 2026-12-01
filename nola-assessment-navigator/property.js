@@ -608,7 +608,35 @@ ${row("Computed tax", `${usd(r.t26 || 0)} → ${usd(r.t27)}`, "LTC millage files
     return { level: a.level, label: plain(a.label), kind: a.kind, area: a.g, city, rank, range, mine: { t26: r.t26, tmv: r.tmv, hs: r.hs > 0 }, mills: meta.mills && meta.mills["2026"] ? meta.mills["2026"][r.d] : null };
   }
 
-  const api = { card, candidateLine, answer, intentOf, context, facts, nextRoll, taxBreakdown, compareRecord, similar, SIMILAR, taxHistory, neighborhood, zipOf: (r, m) => zipOf(rec(r), m) };
+  /* The assessment at a glance (dashboard's first tile): market value → assessed value (and the rule that fits) →
+     exemptions → taxable value → tax, all recorded except the re-derived tax, plus what the 2027 roll changes.
+     Same checks as the tax answer (ratioRule, taxCheck) [S1][S30][S31]. */
+  function assessment(raw, meta) {
+    const r = rec(raw);
+    const mills = meta && meta.mills && meta.mills["2026"] ? meta.mills["2026"][r.d] : null;
+    const rule = ratioRule(r);
+    const ruleText = { "10": "Residential: 10% of market value", "10/15": "Land at 10%, buildings at 15%",
+      freeze: "Assessment freeze in place (value held)", mixed: "Mixed use: land at 10%, building between 10% and 15%" }[rule]
+      || "Not a simple share of market value; ask the Assessor";
+    const ex = [];
+    if (r.hs) ex.push({ label: "Homestead exemption", amount: r.hs });
+    if (r.ve) ex.push({ label: "Veteran exemption", amount: r.ve });
+    if (r.fr) ex.push({ label: "First responder exemption", amount: r.fr });
+    if (r.oe) ex.push({ label: isExempt(r) ? "Exempt status (whole value)" : "Other exemption", amount: r.oe });
+    const gross = mills && r.tav ? r.tav * mills / 1000 : null;
+    const net = gross !== null ? gross - r.th26 : null;
+    const simple = !r.ve && !r.fr && !r.oe && !isExempt(r);
+    return {
+      id: r.id, tmv: r.tmv, lmv: r.lmv, imv: r.imv, tav: r.tav, rule, ruleText, exemptions: ex, tx: r.tx, exempt: isExempt(r),
+      mills, t26: typeof r.t26 === "number" ? r.t26 : null, th26: r.th26, gross, net,
+      matches: simple && net !== null && typeof r.t26 === "number" && Math.abs(net - r.t26) <= 1,
+      freeze: r.fz !== "0", homestead: r.hs > 0, valuationDate: (meta && meta.assessmentDate) || "Jan. 1, 2023",
+      y27: r.has27 ? { tmv: r.m27, tav: r.a27, hs: r.h27, t27: r.t27, valueChanged: r.m27 !== r.tmv, hsChanged: r.h27 !== r.hs } : null,
+      sources: ["S1", "S30"].concat(r.has27 ? ["S31"] : [])
+    };
+  }
+
+  const api = { card, candidateLine, answer, intentOf, context, facts, nextRoll, taxBreakdown, compareRecord, similar, SIMILAR, taxHistory, neighborhood, assessment, zipOf: (r, m) => zipOf(rec(r), m) };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.NolaProperty = api;
 })(typeof window !== "undefined" ? window : this);

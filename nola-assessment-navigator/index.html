@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=optional" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=optional" /></noscript>
-  <link rel="stylesheet" href="style.css?v=20261118j" />
+  <link rel="stylesheet" href="style.css?v=20261201a" />
 </head>
 <body>
   <a class="skip" href="#q">Skip to the question box</a>
@@ -102,11 +102,16 @@
       </div>
 
       <nav class="dash-tabs" aria-label="Dashboard sections">
-        <a href="#t-map">Map</a><a href="#t-hist">Tax history</a><a href="#t-levy">Where it goes</a><a href="#t-hood">Neighborhood</a><a href="#t-zip">ZIP trend</a><a href="#t-sim">Similar homes</a><a href="#compare">Compare</a>
+        <a href="#t-assess">Assessment</a><a href="#t-map">Map</a><a href="#t-hist">Tax history</a><a href="#t-levy">Where it goes</a><a href="#t-hood">Neighborhood</a><a href="#t-zip">ZIP trend</a><a href="#t-sim">Similar homes</a><a href="#compare">Compare</a>
         <a class="dash-tabs-ask" href="#app">Ask about it ↓</a>
       </nav>
 
       <div class="dash-grid">
+        <section class="tile tile-wide tile-assess" id="t-assess" aria-labelledby="assess-title">
+          <div class="tile-head"><h3 id="assess-title">Your assessment</h3><span class="tile-sub" id="assess-sub"></span></div>
+          <div id="assess"></div>
+        </section>
+
         <section class="tile tile-map" id="t-map" aria-labelledby="map-title">
           <div class="tile-head"><h3 id="map-title">Location and neighbors</h3>
             <ul class="map-legend" id="map-legend"><li><span class="lg lg-this"></span>This property</li><li><span class="lg lg-sim"></span>Similar</li><li><span class="lg lg-other"></span>Other parcels nearby</li></ul></div>
@@ -330,13 +335,13 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="kb.js?v=20261118j"></script>
-  <script src="address.js?v=20261118j"></script>
-  <script src="lookup.js?v=20261118j"></script>
-  <script src="property.js?v=20261118j"></script>
-  <script src="ai.js?v=20261118j"></script>
-  <script src="app.js?v=20261118j"></script>
-  <script src="ui.js?v=20261118j"></script>
-  <script src="dash.js?v=20261118j"></script>
+  <script src="kb.js?v=20261201a"></script>
+  <script src="address.js?v=20261201a"></script>
+  <script src="lookup.js?v=20261201a"></script>
+  <script src="property.js?v=20261201a"></script>
+  <script src="ai.js?v=20261201a"></script>
+  <script src="app.js?v=20261201a"></script>
+  <script src="ui.js?v=20261201a"></script>
+  <script src="dash.js?v=20261201a"></script>
 </body>
 </html>

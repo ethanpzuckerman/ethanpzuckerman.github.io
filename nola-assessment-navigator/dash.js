@@ -39,6 +39,45 @@
   });
   document.addEventListener("focusout", hideTip);
 
+  /* ---------- The assessment (first tile): value → assessed → exemptions → taxable → tax ---------- */
+  const fmtDate = d => { const m = /^(\d\d)\/(\d\d)\/(\d{4})$/.exec(d || ""); return m ? new Date(+m[3], +m[1] - 1, +m[2]).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }).replace(/^(\w{3}) /, "$1. ").replace("May. ", "May ") : (d || ""); };
+  function assessTile(r, meta) {
+    const box = $("#assess"), a = P().assessment(r, meta);
+    $("#assess-sub").textContent = `2026 roll · values as of ${fmtDate(a.valuationDate)}`;
+    const step = (label, value, note, kind) => `<div class="as-step${kind ? " as-" + kind : ""}"><span class="as-label">${label}</span><strong class="as-value">${value}</strong>${note ? `<span class="as-note">${note}</span>` : ""}</div>`;
+    const arrow = op => `<div class="as-op" aria-hidden="true"><span>${op}</span></div>`;
+    const exTotal = a.exemptions.reduce((t, x) => t + x.amount, 0);
+    const exNote = a.exemptions.length ? a.exemptions.map(x => `${esc(x.label)} ${usd(x.amount)}`).join(" · ") : "No exemptions on this parcel";
+    const taxNote = a.exempt ? "Exempt: no tax on the assessed value"
+      : a.matches ? `${a.mills} mills, less ${usd(a.th26)} homestead reduction · checks to the cent`
+      : a.mills ? `${a.mills} mills${a.th26 ? `, less ${usd(a.th26)} homestead reduction` : ""}` : "";
+    const chips = [
+      `<span class="chip-s ${a.homestead ? "on" : ""}">${a.homestead ? "✓ Homestead" : "No homestead"}</span>`,
+      `<span class="chip-s ${a.freeze ? "on" : ""}">${a.freeze ? "✓ Assessment freeze" : "No freeze"}</span>`,
+      `<span class="chip-s">${esc(a.ruleText)}</span>`
+    ].join("");
+    const y = a.y27;
+    const y27 = !y ? `<p>No 2027 record for this parcel.</p>` :
+      `<p><strong>2027 roll:</strong> ${y.valueChanged ? `market value changes from ${usd(a.tmv)} to <strong>${usd(y.tmv)}</strong> (${spct(a.tmv ? y.tmv / a.tmv - 1 : null)})` : `market value <strong>unchanged</strong> at ${usd(y.tmv)} (2027 isn't a reappraisal year)`}${y.hsChanged ? `; homestead ${y.hs ? "changes to " + usd(y.hs) : "<strong>removed</strong>"}` : ""}. Tax as filed: <strong>${usd(y.t27)}</strong>, before the Nov. 5 roll-forward ${cite("S31")}.</p>`;
+    let appeal = "";
+    try { appeal = (bot() && bot().appealStatus) ? bot().appealStatus(new Date()).replace(/<cite>(S\d+)<\/cite>/g, (m, id) => cite(id)) : ""; } catch (e) { appeal = ""; }
+    box.innerHTML = `<div class="as-chips">${chips}</div>
+      <div class="as-flow">
+        ${step("Market value", usd(a.tmv), a.lmv || a.imv ? `Land ${usd(a.lmv)} · buildings ${usd(a.imv)}` : "", "rec")}
+        ${arrow(a.rule === "10" ? "× 10%" : a.rule === "10/15" ? "× 10% / 15%" : "→")}
+        ${step("Assessed value", usd(a.tav), esc(a.ruleText), "rec")}
+        ${arrow(exTotal ? "− " + usd(exTotal) : "−")}
+        ${step("Taxable value", usd(a.tx), exNote, "rec")}
+        ${arrow("× mills")}
+        ${step("2026 tax", a.t26 === null ? "—" : usd(a.t26), taxNote, "tax")}
+      </div>
+      <div class="as-foot">
+        <div>${y27}<p class="as-src">Recorded in the Louisiana Tax Commission rolls; the tax check is calculated by the Navigator ${a.sources.map(cite).join("")}.</p></div>
+        <div class="as-appeal"><p class="as-appeal-title">Think the value is wrong?</p>${appeal ? `<p>${appeal}</p>` : ""}
+          <div class="as-acts"><button type="button" class="btn" data-dash="ask" data-q="How was my property assessed?">Explain my assessment</button><button type="button" class="btn ghost" data-dash="ask" data-q="I think my value is wrong">How to appeal</button></div></div>
+      </div>`;
+  }
+
   /* ---------- Tax history (bars, with the possible roll-forward as a dashed range) ---------- */
   function taxHistoryChart(r, box) {
     const h = P().taxHistory(r);
@@ -334,6 +373,7 @@
     $("#dash-addr").textContent = addr(r.a);
     $("#dash-meta").textContent = `Parcel ${r.id} · ${title(String(r.occ || "").split("|")[0])}${r.sub ? " · " + title(r.sub) : ""}`;
     const bill = $("#dash-bill"); if (bill && window.NavigatorUI) bill.href = NavigatorUI.billUrl(r.id, 2026);
+    assessTile(r, S.meta);
     taxHistoryChart(r);
     const mh = $("#mini-hist"); if (mh) taxHistoryChart(r, mh);
     breakdownChart(r, S.meta);
@@ -362,7 +402,7 @@
   }
 
   // Sample dashboard: open the example property and bring the asked-for tile into view.
-  const TILE = { top: "#dash", map: ".tile-map", hist: "#hist-title", hood: "#hood-title", sim: "#sim-title", bill: "#dash" };
+  const TILE = { assess: "#t-assess", top: "#dash", map: ".tile-map", hist: "#hist-title", hood: "#hood-title", sim: "#sim-title", bill: "#dash" };
   function goTile(t) {
     const el = $(TILE[t] || "#dash");
     if (!el) return;
@@ -401,6 +441,7 @@
         else { S.compare.push(S.base.id); toastMsg("Kept. Now search another property; this one will sit beside it."); }
         saveCompare(); refreshCompareUI();
       }
+      if (act === "ask" && b.dataset.q && bot()) { bot().ask(b.dataset.q); const app = $("#app"); if (app) app.scrollIntoView({ behavior: "smooth", block: "start" }); }
       if (act === "clear-compare") { S.compare = []; saveCompare(); refreshCompareUI(); }
     });
     const sample = $("#sample-dash");
