@@ -169,8 +169,10 @@ My final draft (Nov. 15) had Layers 1 and 2 working and an early Layer 3. Since 
 - **Testing.** The 25-question owner test set (19 of 25 right on the first run, 25 of 25 after six fixes, still
   25/25 on Dec. 2), 32 end-to-end checks and 22 dashboard checks all pass on the public site.
 
-> **[YOUR WORDS — 2 to 4 sentences.]** What the Nov. 16 demo audience and instructor said, and what you changed
-> because of it.
+At the Nov. 16 demo, the main feedback was that the site should be easier to navigate. I took that seriously. The
+property dashboard now sits right under the search box instead of below the chat, the menu follows the order of the
+page, a bar lets you jump to any part of a property's dashboard, and a button takes you back to the top. I also made
+a looked-up property open on its assessment, so the thing an owner came for is the first thing they see.
 
 > **[YOUR WORDS — 2 to 4 sentences.]** What your five outside testers told you and what you changed (the same
 > results as Part B of the human backup plan).
