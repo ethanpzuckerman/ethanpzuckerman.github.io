@@ -1,6 +1,6 @@
 # Simulated user testing: full transcripts
 
-Run December 2, 2026 on http://localhost:8765/ by `node tests/simulated_testers.js`.
+Run December 2, 2026 on https://ethanpzuckerman.github.io/nola-assessment-navigator/ by `node tests/simulated_testers.js`.
 
 **These are simulated testers:** five scripted owner personas that follow the steps of the tester page (`tester.html`) on the live site, in their own words. Every answer below is exactly what the site said. They are not real people; testing with real owners is still to do.
 
