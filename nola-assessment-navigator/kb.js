@@ -172,6 +172,32 @@ const ENTRIES = [
     sources: ["S42", "S27", "S35"], contact: true
   },
   {
+    id: "tax-high", topic: "From value to tax bill",
+    title: "Why a tax bill is high, or jumped",
+    core: ["high", "doubled", "jump", "jumped", "spike", "higher"],
+    keywords: ["why", "high", "higher", "doubled", "double", "jump", "jumped", "increase", "increased", "went", "up", "so", "much", "big", "bill", "tax", "taxes", "client", "suddenly", "expensive"],
+    phrases: ["tax so high", "taxes so high", "bill so high", "property tax so high", "taxes are so high", "tax is so high", "more than doubled", "bill doubled", "tax doubled", "taxes doubled", "went up so much", "bill went up", "taxes went up", "tax went up", "bill jumped", "tax jumped", "why did my tax", "why did my bill", "why is my tax", "why are my taxes", "why is my bill"],
+    answer: `<p><strong>The bill is figured the same way for everyone:</strong> market value × 10% for a home (15% for commercial buildings) = assessed value; minus exemptions such as the $7,500 homestead = taxable value; × the millage ÷ 1,000 = the tax <cite>S1</cite><cite>S11</cite>. The 2026 rate is 131.99 mills on the East Bank and 132.01 in Algiers <cite>S30</cite>.</p>
+<p><strong>The usual reasons a bill is high or suddenly jumps:</strong></p>
+<ul><li><strong>A missing or removed exemption.</strong> Losing homestead adds about $904 a year at 2026 rates, which can double a small bill <cite>S2</cite><cite>S30</cite>. A dropped assessment freeze (owners 65 and older) or veteran exemption does the same <cite>S7</cite>.</li>
+<li><strong>A new value at reappraisal.</strong> Values were reset for 2024 (as of Jan. 1, 2023) and hold through 2027; between reappraisals they change only for sales, construction or damage <cite>S15</cite>.</li>
+<li><strong>Higher millage.</strong> For 2027 the East Bank levee millage rises from 10.79 to 12.28 <cite>S31</cite>, and the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 <cite>S33</cite>.</li>
+<li><strong>Charges billed on top,</strong> such as the Downtown Development District or a neighborhood security district <cite>S11</cite><cite>S17</cite>, and 1% a month interest on a late bill <cite>S12</cite>.</li></ul>
+<p><strong>To see which one applies,</strong> look up the property: I'll show its record for both years, and "What changed?" names the cause the record shows. If an exemption disappeared, contact the Assessor's Office quickly.</p>`,
+    sources: ["S1", "S11", "S30", "S2", "S7", "S15", "S31", "S33", "S17", "S12"], contact: true
+  },
+  {
+    id: "homestead-rental", topic: "Exemptions",
+    title: "Homestead on a rental property",
+    core: ["rental", "landlord", "rent"],
+    keywords: ["rental", "rent", "renting", "landlord", "tenant", "tenants", "investment", "homestead", "exemption", "out", "lease", "second", "another"],
+    phrases: ["rent it out", "rental property", "rental house", "rental home", "investment property", "second home", "landlord", "a house i rent", "house i rent out", "my tenants", "a tenant"],
+    answer: `<p><strong>No, not on a property you rent out.</strong> The homestead exemption is only for the home you own <strong>and live in</strong> as your primary residence, and a person or married couple can have only one <cite>S2</cite><cite>S3</cite>. A house you rent to someone else, or a second home, doesn't qualify.</p>
+<p>If you <strong>live in one half of a double</strong> and rent the other half, that's a different case: ask "What about half of a double?", because the answer depends on how the Assessor treats the owner-occupied side.</p>
+<p>That's also why a rental usually pays more than an identical house next door that the owner lives in: at 2026 rates, homestead takes about $904 a year off the neighbor's bill <cite>S30</cite>.</p>`,
+    sources: ["S2", "S3", "S30"], contact: true
+  },
+  {
     id: "bill-due", topic: "From value to tax bill",
     title: "When the bill comes and how to pay",
     core: ["due","pay"],
@@ -239,7 +265,7 @@ const ENTRIES = [
     title: "Homestead when you live in half of a double",
     core: ["double", "duplex"],
     keywords: ["double", "duplex", "half", "side", "shotgun", "two-family", "fourplex", "units", "tenant", "rent", "renting", "upstairs", "downstairs", "multi-family"],
-    phrases: ["half of a double", "one side of a double", "live in one side", "live in half", "rent out the other", "rent the other side", "other half", "owner occupied double", "two family", "shotgun double", "live in one unit"],
+    phrases: ["half of a double", "one side of a double", "live in one side", "live in half", "rent out the other", "rent the other side", "other half", "owner occupied double", "two family", "shotgun double", "live in one unit", "one side", "other side", "my double", "a double", "side of my", "live in the other"],
     answer: `<p><strong>Short answer: you can get a homestead exemption on a double you own and live in, but I don't know exactly how the Assessor applies it to the rented half.</strong> That is a question for the Assessor's Office.</p>
 <p>What the law says:</p>
 <ul><li>The exemption covers the home that is <strong>owned and occupied</strong> by the owner, up to $7,500 of assessed value <cite>S2</cite>. A rental you don't live in can't get it.</li>
@@ -278,7 +304,7 @@ const ENTRIES = [
     title: "Special Assessment Level (\"the freeze\") for seniors, disabled owners, and veterans",
     core: ["freeze","sal"],
     keywords: ["freeze", "frozen", "senior", "seniors", "65", "older", "elderly", "retired", "retiree", "age", "disabled", "disability", "sal", "special", "level", "income", "limit", "fixed"],
-    phrases: ["special assessment level", "over 65", "break for seniors", "senior citizen", "fixed income", "i'm 6", "i am 6", "i'm 7", "i am 7", "years old", "freeze my assessment", "senior freeze", "assessment frozen", "income limit", "have the freeze", "with the freeze", "frozen but", "freeze but"],
+    phrases: ["special assessment level", "over 65", "break for seniors", "senior citizen", "fixed income", "i'm 6", "i am 6", "i'm 7", "i am 7", "years old", "freeze my assessment", "senior freeze", "assessment frozen", "income limit", "have the freeze", "with the freeze", "frozen but", "freeze but", "im 6", "im 7", "im 8", "i'm 8", "still have to pay", "do seniors", "too old", "retired", "elderly"],
     answer: `<p>The <strong>Special Assessment Level (SAL)</strong> freezes your home's <strong>assessed value</strong> at the level of the first year you qualify <cite>S1</cite>.</p>
 <p><strong>Who qualifies</strong> under the Louisiana Constitution <cite>S1</cite>: your home must have the homestead exemption, and you must be (a) 65 or older, (b) permanently and totally disabled, (c) a veteran with a service-connected disability rating of 50% or more, or (d) the owner's family in certain military cases (killed or missing in action, or a prisoner of war).</p>
 <p><strong>Income limit</strong> <cite>S1</cite>: your adjusted gross income on last year's federal return can't be over <strong>$100,000</strong>, a figure that is adjusted for inflation starting with tax year 2026. A change voters approved on Nov. 3, 2026 raises the limit to <strong>$150,000</strong> effective Jan. 1, 2027, with inflation adjustments from tax year 2028 <cite>S1</cite><cite>S36</cite>. I don't have the exact inflation-adjusted figure for this year, so please confirm it with the Assessor.</p>

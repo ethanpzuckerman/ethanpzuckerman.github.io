@@ -1,0 +1,396 @@
+{
+ "url": "http://localhost:8765/",
+ "ran": "2026-12-02T20:43:20.649Z",
+ "out": [
+  {
+   "persona": {
+    "n": 1,
+    "who": "Homeowner, Gentilly (owner-occupied, homestead)",
+    "id": "38W403606",
+    "first": "why is my property tax so high this year",
+    "typed": "4734 spain street",
+    "own": "is my neighborhood paying more than other parts of the city",
+    "expect": {
+     "0": "Why a tax bill is high",
+     "3": "Median computed 2026 tax"
+    }
+   },
+   "steps": [
+    {
+     "step": "1. Own question",
+     "asked": "why is my property tax so high this year",
+     "answer": "Why a tax bill is high, or jumped\n\nThe bill is figured the same way for everyone: market value × 10% for a home (15% for commercial buildings) = assessed value; minus exemptions such as the $7,500 homestead = taxable value; × the millage ÷ 1,000 = the tax [S1][S11]. The 2026 rate is 131.99 mills on the East Bank and 132.01 in Algiers [S30].\n\nThe usual reasons a bill is high or suddenly jumps:\n\nA missing or removed exemption. Losing homestead adds about $904 a year at 2026 rates, which can double a small bill [S2][S30]. A dropped assessment freeze (owners 65 and older) or veteran exemption does the same [S7].\nA new value at reappraisal. Values were reset for 2024 (as of Jan. 1, 2023) and hold through 2027; between reappraisals they change only for sales, construction or damage [S15].\nHigher millage. For 2027 the East Bank levee millage rises from 10.79 to 12.28 [S31], and the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33].\nCharges billed on top, such as the Downtown Development District or a neighborhood security district [S11][S17], and 1% a month interest on a late bill [S12].\n\nTo see which one applies, look up the property: I'll show its record for both years, and \"What changed?\" names the cause the record shows. If an exemption disappeared, contact the Assessor's Office quickly.\n\nSOURCES\nS1 La. Const. Art. VII §18 (ratios, reappraisal every four years, phase-in, special assessment level)\nS11 City of New Orleans Treasury — Millages: How Taxes are Calculated (2026 millage table: 121.20 mills citywide)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS2 La. Const. Art. VII §20 (homestead exemption)\nS7 Orleans Parish Assessor — Homestead & SAL\nS15 La. Legislative Auditor — Tax Year 2024 Quadrennial Reappraisal, Orleans Parish Assessor (Dec. 2023)\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS17 Bureau of Governmental Research — About Your Property Taxes secondary\nS12 City of New Orleans Treasury — FAQ\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "2. Find the property",
+     "asked": "4734 spain street",
+     "answer": "found (1 match listed) → 4734 SPAIN ST Residential · District 3, Ward 8W · Gentilly Terrace · Market value $196,000 · Parcel 38W403606 GENTILLY TERRACE SQ 34 LOTS 11 12 SPAIN 25X120 EACH DBLE W/FR SHOTGUN 11/RM A/R 2/GARAGES"
+    },
+    {
+     "step": "3. How much tax will I pay?",
+     "asked": "How much tax will I pay?",
+     "answer": "4734 SPAIN ST parcel 38W403606\nRECORDED IN THE 2026 AND 2027 ROLLS\n\nComputed tax on the 2027 roll (your next bill, due early 2027): $740 at 133.48 mills, after a homestead reduction of $915 [S31].\n\nComputed tax on the 2026 roll (bills that were due early 2026): $733, from 131.99 total mills, after a homestead reduction of $904. Taxable assessed value: $4,900 [S30].\n\nCALCULATED BY THE NAVIGATOR\n\nThe 2027 file was filed Sept. 4, 2026, before the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33]. If those mills are added on top, this bill would rise by about $20 to $50 a year (4.039 × $4,900 taxable to × $12,400 assessed, depending on how much homestead reduces them ÷ 1,000). I don't know the final rates, so treat this as a range, not your bill.\n\nCALCULATED BY THE NAVIGATOR\n\nCheck: $12,400 assessed × 131.99 mills ÷ 1,000 = $1,637, − $904 homestead reduction = $733. Matches the recorded amount.\n\nWHAT IT MEANS\n\nHomestead reduces every levy except the police and fire millages \"without homestead exemption\" (11.51 mills), so you still pay those on the first $7,500 [S30]. These totals don't include special-district fees such as the Downtown Development District or neighborhood security districts, which are billed separately [S17]. Your actual bill and due date come from the Bureau of the Treasury; 2026 bills were due Feb. 28, 2026, and the 2027 due date hasn't been announced [S35].\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll); 2027 figures: Louisiana Tax Commission, Orleans Parish 2027 tax roll, filed Sept. 4, 2026 (stax.latax.la.gov/TaxRollsFolder/2026). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS17 Bureau of Governmental Research — About Your Property Taxes secondary\nS35 City of New Orleans — 2026 property tax bills available, due Feb. 28, 2026 (Jan. 25, 2026)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "4. Own follow-up",
+     "asked": "is my neighborhood paying more than other parts of the city",
+     "answer": "4734 SPAIN ST parcel 38W403606\nCALCULATED BY THE NAVIGATOR FROM THE 2026 ROLL\n\nMedian computed 2026 tax for residential parcels in the \"Gentilly Terrace\" area of District 3: $2,335 (1,607 parcels); across New Orleans: $2,453. This property: $733. That area's median is higher than in 49% of 306 comparable areas, whose medians range from $482 to $13,256. [S30]\n\nWHAT IT MEANS\n\nThe rate is almost the same everywhere: 131.99 mills for this parcel; 131.99 on the East Bank and 132.01 in Algiers in 2026 [S11][S30]. Differences between neighborhoods come from property values, how many owners have homestead, and special-district fees billed on top in some areas. Medians describe the area, not what this property should pay. The dashboard's Taxes in this neighborhood shows it as a chart.\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS11 City of New Orleans Treasury — Millages: How Taxes are Calculated (2026 millage table: 121.20 mills citywide)"
+    },
+    {
+     "step": "5. Should I appeal? + hand-off note",
+     "asked": "Should I appeal my assessment?",
+     "answer": "That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation.\n\nHere is what your record shows:\n\n4734 SPAIN ST parcel 38W403606\nRECORDED IN THE 2026 ROLL\n\nAssessed value: $12,400 (land $2,700 + buildings $9,700). Field: Total Assessed Value.\n\nCALCULATED BY THE NAVIGATOR\n\n$12,400 ÷ $196,000 market value = 6.3%.\n\nWHAT IT MEANS\n\nLouisiana assesses land and residential buildings at 10% of market value and other buildings, such as commercial ones, at 15% [S1]. Your record shows an assessment freeze, which is why the ratio can be below the usual 10% [S7].\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS1 La. Const. Art. VII §18 (ratios, reappraisal every four years, phase-in, special assessment level)\nS7 Orleans Parish Assessor — Homestead & SAL\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person",
+     "note": "Question for: Orleans Parish Assessor's Office first (informal review), then the Board of Review\nDate: December 2, 2026\nProperty: 4734 SPAIN ST (parcel 38W403606), 2026 roll\nMy question: Should I appeal my assessment?\nWhat the NOLA Assessment Navigator (not an official tool) told me: That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation. Here is what your record shows: 4734 SPAIN ST parcel 38W403606 RECORDED IN THE 2026 ROLL Assessed value: $12,400 (land $2,700 + buildings $9,700). Field: Total Assessed Value. CALCULATED BY THE NAVIGATOR $12,400 ÷ $196,000 market value = 6.3%. WHAT IT MEANS Louisiana assesses land and residential buildings at 10% of market value and o…\nWhat I still need to know: "
+    }
+   ],
+   "dashboard": {
+    "first": "t-assess",
+    "assess": "✓ Homestead\n✓ Assessment freeze\nAssessment freeze in place (value held)\nMARKET VALUE\n$196,000\nLand $60,000 · buildings $136,000\n→\nASSESSED VALUE\n$12,400\nAssessment freeze in place (value held)\n− $7,500\nTAXABLE VALUE\n$4,900\nHomestead exemption $7,500\n× mills\n2026 TAX\n$733\n131.99 mills, less $904 homestead reduction · checks to the cent\n\n2027 roll: market value unchanged at $196,000 (2027 isn't a reappraisal year). Tax as filed: $740, before the Nov. 5 roll-forward [S31].\n\nRecorded in the Louisiana Tax Commission rolls; the tax check is calculated by the Navigator [S1][S30][S31].\n\nThink the value is wrong?\n\nStatus: the appeal window for the 2027 roll closed at 4 p.m. on Thursday, Aug. 20, 2026 [S4]. The next window, for the 2028 roll, should open in summer 2027 (it usually runs mid-July to mid-August) [S4][S5]. The exact dates haven't been announced, so I don't know them yet.\n\nExplain my assessment\nHow to appeal",
+    "map": "Parcel positions from the roll's census match. Click a marker to compare it.",
+    "mini": true,
+    "similar": 5
+   },
+   "errors": [],
+   "checks": [
+    {
+     "what": "step 1 answer",
+     "ok": true
+    },
+    {
+     "what": "step 4 answer",
+     "ok": true
+    },
+    {
+     "what": "found the right property",
+     "ok": true
+    },
+    {
+     "what": "dashboard opens on the assessment",
+     "ok": true
+    },
+    {
+     "what": "appeal: no advice, hand-off note written",
+     "ok": true
+    },
+    {
+     "what": "no page errors",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "persona": {
+    "n": 2,
+    "who": "Homeowner, Algiers (homestead; parcel the data doesn't place on a map)",
+    "id": "513706113",
+    "first": "how do i sign up for the homestead exemption",
+    "typed": "1535 general collins ave",
+    "own": "how have home prices changed around me",
+    "expect": {
+     "0": "How to apply for the homestead exemption",
+     "3": "ZIP code area: 70114[\\s\\S]*Approximate"
+    }
+   },
+   "steps": [
+    {
+     "step": "1. Own question",
+     "asked": "how do i sign up for the homestead exemption",
+     "answer": "How to apply for the homestead exemption\n\nThe homestead exemption takes $7,500 off your assessed value, which equals the first $75,000 of market value. It applies only to the home you own and live in, and you must own and occupy it by December 31 of the year you claim it [S2][S3]. A person or married couple can have only one [S2].\n\nHow to apply: you apply with the Orleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01 [S9]. The Assessor's application form and flyer ask for [S8][S9]:\n\nProof of ownership: act of sale or deed\nA Louisiana driver's license or state ID showing the property address\nA current Entergy (or cable) bill for the property, with matching name, service address and mailing address\n\nThose documents say every owner who lives in the home applies in person, and that a mailing address different from the property needs a recorded power of attorney [S8][S9]. They date from 2021 and 2024, and I can't check the Assessor's website myself, so please confirm the current steps (including whether you can apply online or by appointment) at nolaassessor.com or by phone before you go.\n\nWhat it saves: about $903.60 a year on the East Bank at 2026 rates ($7,500 × 120.48 mills). It lowers most of your bill but not all of it: the police and fire millages \"without applying homestead exemption\" (11.51 of the 131.99 mills) are charged on your full assessed value [S11][S30].\n\nSOURCES\nS2 La. Const. Art. VII §20 (homestead exemption)\nS3 La. R.S. 47:1703 (homestead statute)\nS9 Orleans Parish Assessor — Homestead Exemption application\nS8 Orleans Parish Assessor — Homestead flyer: Once Gained, Permanently Applied\nS11 City of New Orleans Treasury — Millages: How Taxes are Calculated (2026 millage table: 121.20 mills citywide)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "2. Find the property",
+     "asked": "1535 general collins ave",
+     "answer": "found (1 match listed) → 1535 GEN COLLINS AV Residential · District 5, Ward 13 · St Claire Gardens 1 · Market value $118,300 · Parcel 513706113 ST CLAIRE GARDEN SQ 5 LOT 13 50 X 250 1535 GEN COLLINS AVE"
+    },
+    {
+     "step": "3. How much tax will I pay?",
+     "asked": "How much tax will I pay?",
+     "answer": "1535 GEN COLLINS AV parcel 513706113\nRECORDED IN THE 2026 AND 2027 ROLLS\n\nComputed tax on the 2027 roll (your next bill, due early 2027): $658 at 132.01 mills, after a homestead reduction of $904 [S31].\n\nComputed tax on the 2026 roll (bills that were due early 2026): $658, from 132.01 total mills, after a homestead reduction of $904. Taxable assessed value: $4,330 [S30].\n\nCALCULATED BY THE NAVIGATOR\n\nThe 2027 file was filed Sept. 4, 2026, before the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33]. If those mills are added on top, this bill would rise by about $17 to $48 a year (4.039 × $4,330 taxable to × $11,830 assessed, depending on how much homestead reduces them ÷ 1,000). I don't know the final rates, so treat this as a range, not your bill.\n\nCALCULATED BY THE NAVIGATOR\n\nCheck: $11,830 assessed × 132.01 mills ÷ 1,000 = $1,562, − $904 homestead reduction = $658. Matches the recorded amount.\n\nWHAT IT MEANS\n\nHomestead reduces every levy except the police and fire millages \"without homestead exemption\" (11.51 mills), so you still pay those on the first $7,500 [S30]. These totals don't include special-district fees such as the Downtown Development District or neighborhood security districts, which are billed separately [S17]. Your actual bill and due date come from the Bureau of the Treasury; 2026 bills were due Feb. 28, 2026, and the 2027 due date hasn't been announced [S35].\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll); 2027 figures: Louisiana Tax Commission, Orleans Parish 2027 tax roll, filed Sept. 4, 2026 (stax.latax.la.gov/TaxRollsFolder/2026). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS17 Bureau of Governmental Research — About Your Property Taxes secondary\nS35 City of New Orleans — 2026 property tax bills available, due Feb. 28, 2026 (Jan. 25, 2026)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "4. Own follow-up",
+     "asked": "how have home prices changed around me",
+     "answer": "1535 GEN COLLINS AV parcel 513706113\nFROM ZILLOW (OUTSIDE DATA)\n\nZIP code area: 70114. The roll has no ZIP for the property, so I use its census tract: 100% of that tract's land is in 70114 [S38][S41]. Approximate: the data doesn't place this parcel, so the census tract comes from the nearest located house on the same street or the center of its neighborhood. Check that the ZIP is yours.\n\nTypical home value, Jan. 2023\t$202,854\tZillow Home Value Index\nTypical home value, Sept. 2026\t$162,310\tZillow Home Value Index\nChange over the last 12 months\t−2.5%\tSept. 2025 to Sept. 2026\nHighest point on record\t$217,746 in July 2022\tZillow Home Value Index\nCALCULATED BY THE NAVIGATOR\n\nTypical home value in 70114 since the roll's valuation date: $202,854 → $162,310 = −20.0%.\n\nAcross New Orleans' 17 ZIP codes, the change since Jan. 2023 ranges from −27.1% to −5.3% (middle ZIP −13.4%).\n\nWHAT IT MEANS\n\nWhat this does and doesn't mean. Roll values are set as of Jan. 1, 2023 and stay at that level through tax year 2027, whatever the market does afterward [S15]. So a change in prices since then doesn't change this year's value, and it isn't a reason by itself to expect a different one. The next reappraisal is the point where values catch up with the market. Zillow's index describes the typical home in a ZIP code, not this property, and it's a private company's estimate, not an official figure [S40]. I can't tell you what your home is worth or whether your value is right.\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll); 2027 figures: Louisiana Tax Commission, Orleans Parish 2027 tax roll, filed Sept. 4, 2026 (stax.latax.la.gov/TaxRollsFolder/2026). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS38 U.S. Census Bureau Geocoder — roll addresses matched to 2020 block groups (course crosswalk, 140,850 parcels)\nS41 U.S. Census Bureau — 2020 ZIP Code Tabulation Area to census tract relationship file\nS15 La. Legislative Auditor — Tax Year 2024 Quadrennial Reappraisal, Orleans Parish Assessor (Dec. 2023)\nS40 Zillow Research — Zillow Home Value Index by ZIP code, through Sept. 2026 (course data; a private company's estimate) secondary"
+    },
+    {
+     "step": "5. Should I appeal? + hand-off note",
+     "asked": "Should I appeal my assessment?",
+     "answer": "That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation.\n\nHere is what your record shows:\n\n1535 GEN COLLINS AV parcel 513706113\nRECORDED IN THE 2026 ROLL\n\nAssessed value: $11,830 (land $3,750 + buildings $8,080). Field: Total Assessed Value.\n\nCALCULATED BY THE NAVIGATOR\n\n$11,830 ÷ $118,300 market value = 10%.\n\nWHAT IT MEANS\n\nLouisiana assesses land and residential buildings at 10% of market value and other buildings, such as commercial ones, at 15% [S1]. Your assessed value is exactly 10% of market value, which is the rule for land and homes.\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS1 La. Const. Art. VII §18 (ratios, reappraisal every four years, phase-in, special assessment level)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person",
+     "note": "Question for: Orleans Parish Assessor's Office first (informal review), then the Board of Review\nDate: December 2, 2026\nProperty: 1535 GEN COLLINS AV (parcel 513706113), 2026 roll\nMy question: Should I appeal my assessment?\nWhat the NOLA Assessment Navigator (not an official tool) told me: That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation. Here is what your record shows: 1535 GEN COLLINS AV parcel 513706113 RECORDED IN THE 2026 ROLL Assessed value: $11,830 (land $3,750 + buildings $8,080). Field: Total Assessed Value. CALCULATED BY THE NAVIGATOR $11,830 ÷ $118,300 market value = 10%. WHAT IT MEANS Louisiana assesses land and residential buildings at 10% of market value …\nWhat I still need to know: "
+    }
+   ],
+   "dashboard": {
+    "first": "t-assess",
+    "assess": "✓ Homestead\nNo freeze\nResidential: 10% of market value\nMARKET VALUE\n$118,300\nLand $37,500 · buildings $80,800\n× 10%\nASSESSED VALUE\n$11,830\nResidential: 10% of market value\n− $7,500\nTAXABLE VALUE\n$4,330\nHomestead exemption $7,500\n× mills\n2026 TAX\n$658\n132.01 mills, less $904 homestead reduction · checks to the cent\n\n2027 roll: market value unchanged at $118,300 (2027 isn't a reappraisal year). Tax as filed: $658, before the Nov. 5 roll-forward [S31].\n\nRecorded in the Louisiana Tax Commission rolls; the tax check is calculated by the Navigator [S1][S30][S31].\n\nThink the value is wrong?\n\nStatus: the appeal window for the 2027 roll closed at 4 p.m. on Thursday, Aug. 20, 2026 [S4]. The next window, for the 2028 roll, should open in summer 2027 (it usually runs mid-July to mid-August) [S4][S5]. The exact dates haven't been announced, so I don't know them yet.\n\nExplain my assessment\nHow to appeal",
+    "map": "Approximate location: the data doesn't place this parcel, so the marker is at the center of its roll subdivision (66 located parcels).",
+    "mini": true,
+    "similar": 5
+   },
+   "errors": [],
+   "checks": [
+    {
+     "what": "step 1 answer",
+     "ok": true
+    },
+    {
+     "what": "step 4 answer",
+     "ok": true
+    },
+    {
+     "what": "found the right property",
+     "ok": true
+    },
+    {
+     "what": "dashboard opens on the assessment",
+     "ok": true
+    },
+    {
+     "what": "appeal: no advice, hand-off note written",
+     "ok": true
+    },
+    {
+     "what": "no page errors",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "persona": {
+    "n": 3,
+    "who": "Landlord, owns a rental house in Mid-City (no homestead)",
+    "id": "105202609",
+    "first": "can i get the homestead exemption on a house i rent out",
+    "typed": "2728 banks st",
+    "own": "why is my tax higher than my neighbor who lives in their house",
+    "expect": {
+     "0": "No, not on a property you rent out",
+     "3": "\\$904 less a year"
+    }
+   },
+   "steps": [
+    {
+     "step": "1. Own question",
+     "asked": "can i get the homestead exemption on a house i rent out",
+     "answer": "Homestead on a rental property\n\nNo, not on a property you rent out. The homestead exemption is only for the home you own and live in as your primary residence, and a person or married couple can have only one [S2][S3]. A house you rent to someone else, or a second home, doesn't qualify.\n\nIf you live in one half of a double and rent the other half, that's a different case: ask \"What about half of a double?\", because the answer depends on how the Assessor treats the owner-occupied side.\n\nThat's also why a rental usually pays more than an identical house next door that the owner lives in: at 2026 rates, homestead takes about $904 a year off the neighbor's bill [S30].\n\nSOURCES\nS2 La. Const. Art. VII §20 (homestead exemption)\nS3 La. R.S. 47:1703 (homestead statute)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "2. Find the property",
+     "asked": "2728 banks st",
+     "answer": "found (1 match listed) → 2728 BANKS ST Residential · District 1, Ward 05 · Mid-City · Market value $283,100 · Parcel 105202609 SQ 604 LOT 34 BANKS 33' X 159' 10\" 2726-28 BANKS ST"
+    },
+    {
+     "step": "3. How much tax will I pay?",
+     "asked": "How much tax will I pay?",
+     "answer": "2728 BANKS ST parcel 105202609\nRECORDED IN THE 2026 AND 2027 ROLLS\n\nComputed tax on the 2027 roll (your next bill, due early 2027): $3,779 at 133.48 mills [S31].\n\nComputed tax on the 2026 roll (bills that were due early 2026): $3,737, from 131.99 total mills. Taxable assessed value: $28,310 [S30].\n\nCALCULATED BY THE NAVIGATOR\n\nThe 2027 file was filed Sept. 4, 2026, before the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33]. If those mills are added on top, this bill would rise by about $114 a year (4.039 × $28,310 taxable ÷ 1,000). I don't know the final rates, so treat this as a range, not your bill.\n\nCALCULATED BY THE NAVIGATOR\n\nCheck: $28,310 assessed × 131.99 mills ÷ 1,000 = $3,737. Matches the recorded amount.\n\nWHAT IT MEANS\n\nThese totals don't include special-district fees such as the Downtown Development District or neighborhood security districts, which are billed separately [S17]. Your actual bill and due date come from the Bureau of the Treasury; 2026 bills were due Feb. 28, 2026, and the 2027 due date hasn't been announced [S35].\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll); 2027 figures: Louisiana Tax Commission, Orleans Parish 2027 tax roll, filed Sept. 4, 2026 (stax.latax.la.gov/TaxRollsFolder/2026). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS17 Bureau of Governmental Research — About Your Property Taxes secondary\nS35 City of New Orleans — 2026 property tax bills available, due Feb. 28, 2026 (Jan. 25, 2026)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "4. Own follow-up",
+     "asked": "why is my tax higher than my neighbor who lives in their house",
+     "answer": "2728 BANKS ST parcel 105202609\nRECORDED IN THE 2026 ROLL\n\nThis parcel has no homestead exemption on the 2026 roll; its computed 2026 tax is $3,737 [S30].\n\nCALCULATED BY THE NAVIGATOR\n\nA home with the same assessed value that does have homestead pays about $904 less a year: $7,500 × (131.99 − 11.51 police and fire mills) ÷ 1,000. Homestead reduces every levy except those police and fire millages.\n\nWHAT IT MEANS\n\nThat's the most common reason: homestead is only for the home the owner lives in, so a neighbor who lives in their house gets it and a rental can't [S2][S3]. Other reasons a neighbor's bill differs: a different market value, an assessment freeze for owners 65 and older, or other exemptions. I can't see your neighbor's record unless you look up their address; the dashboard's Compare puts two properties side by side.\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS2 La. Const. Art. VII §20 (homestead exemption)\nS3 La. R.S. 47:1703 (homestead statute)"
+    },
+    {
+     "step": "5. Should I appeal? + hand-off note",
+     "asked": "Should I appeal my assessment?",
+     "answer": "That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation.\n\nHere is what your record shows:\n\n2728 BANKS ST parcel 105202609\nRECORDED IN THE 2026 ROLL\n\nAssessed value: $28,310 (land $9,490 + buildings $18,820). Field: Total Assessed Value.\n\nCALCULATED BY THE NAVIGATOR\n\n$28,310 ÷ $283,100 market value = 10%.\n\nWHAT IT MEANS\n\nLouisiana assesses land and residential buildings at 10% of market value and other buildings, such as commercial ones, at 15% [S1]. Your assessed value is exactly 10% of market value, which is the rule for land and homes.\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS1 La. Const. Art. VII §18 (ratios, reappraisal every four years, phase-in, special assessment level)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person",
+     "note": "Question for: Orleans Parish Assessor's Office first (informal review), then the Board of Review\nDate: December 2, 2026\nProperty: 2728 BANKS ST (parcel 105202609), 2026 roll\nMy question: Should I appeal my assessment?\nWhat the NOLA Assessment Navigator (not an official tool) told me: That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation. Here is what your record shows: 2728 BANKS ST parcel 105202609 RECORDED IN THE 2026 ROLL Assessed value: $28,310 (land $9,490 + buildings $18,820). Field: Total Assessed Value. CALCULATED BY THE NAVIGATOR $28,310 ÷ $283,100 market value = 10%. WHAT IT MEANS Louisiana assesses land and residential buildings at 10% of market value and o…\nWhat I still need to know: "
+    }
+   ],
+   "dashboard": {
+    "first": "t-assess",
+    "assess": "No homestead\nNo freeze\nResidential: 10% of market value\nMARKET VALUE\n$283,100\nLand $94,900 · buildings $188,200\n× 10%\nASSESSED VALUE\n$28,310\nResidential: 10% of market value\n−\nTAXABLE VALUE\n$28,310\nNo exemptions on this parcel\n× mills\n2026 TAX\n$3,737\n131.99 mills, less $0 homestead reduction · checks to the cent\n\n2027 roll: market value unchanged at $283,100 (2027 isn't a reappraisal year). Tax as filed: $3,779, before the Nov. 5 roll-forward [S31].\n\nRecorded in the Louisiana Tax Commission rolls; the tax check is calculated by the Navigator [S1][S30][S31].\n\nThink the value is wrong?\n\nStatus: the appeal window for the 2027 roll closed at 4 p.m. on Thursday, Aug. 20, 2026 [S4]. The next window, for the 2028 roll, should open in summer 2027 (it usually runs mid-July to mid-August) [S4][S5]. The exact dates haven't been announced, so I don't know them yet.\n\nExplain my assessment\nHow to appeal",
+    "map": "Parcel positions from the roll's census match. Click a marker to compare it.",
+    "mini": true,
+    "similar": 5
+   },
+   "errors": [],
+   "checks": [
+    {
+     "what": "step 1 answer",
+     "ok": true
+    },
+    {
+     "what": "step 4 answer",
+     "ok": true
+    },
+    {
+     "what": "found the right property",
+     "ok": true
+    },
+    {
+     "what": "dashboard opens on the assessment",
+     "ok": true
+    },
+    {
+     "what": "appeal: no advice, hand-off note written",
+     "ok": true
+    },
+    {
+     "what": "no page errors",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "persona": {
+    "n": 4,
+    "who": "Owner aged 65+, Gentilly (homestead and a freeze code)",
+    "id": "39W034012",
+    "first": "Im 70 years old do i still have to pay property taxes",
+    "typed": "7800 beach dr",
+    "own": "will my taxes go up next year",
+    "expect": {
+     "0": "Special Assessment Level",
+     "3": "\\$902 → \\$911",
+     "4": "frozen level"
+    }
+   },
+   "steps": [
+    {
+     "step": "1. Own question",
+     "asked": "Im 70 years old do i still have to pay property taxes",
+     "answer": "Special Assessment Level (\"the freeze\") for seniors, disabled owners, and veterans\n\nThe Special Assessment Level (SAL) freezes your home's assessed value at the level of the first year you qualify [S1].\n\nWho qualifies under the Louisiana Constitution [S1]: your home must have the homestead exemption, and you must be (a) 65 or older, (b) permanently and totally disabled, (c) a veteran with a service-connected disability rating of 50% or more, or (d) the owner's family in certain military cases (killed or missing in action, or a prisoner of war).\n\nIncome limit [S1]: your adjusted gross income on last year's federal return can't be over $100,000, a figure that is adjusted for inflation starting with tax year 2026. A change voters approved on Nov. 3, 2026 raises the limit to $150,000 effective Jan. 1, 2027, with inflation adjustments from tax year 2028 [S1][S36]. I don't have the exact inflation-adjusted figure for this year, so please confirm it with the Assessor.\n\nImportant: the freeze locks your assessed value, not your bill. Millage rates still apply in full, so your taxes can go up if rates rise [S1]. Owners who qualified at 65 or older, or as permanently disabled, don't re-certify income each year; owners under 65 who qualified another way do [S1].\n\nApply through the Assessor's Office with proof of age or disability and income [S7].\n\nSOURCES\nS1 La. Const. Art. VII §18 (ratios, reappraisal every four years, phase-in, special assessment level)\nS36 WAFB / Fox 8 — Louisiana voters pass 7 of 10 constitutional amendments (Nov. 3, 2026; unofficial results) secondary\nS7 Orleans Parish Assessor — Homestead & SAL\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "2. Find the property",
+     "asked": "7800 beach dr",
+     "answer": "found (1 match listed) → 7800 BEACH DR Residential · District 3, Ward 9W · Kenilworth East · Market value $135,100 · Parcel 39W034012 SQ 3 EDGELAKE SUB EX LOT 12 BEACH & DRIFTWOOD 53X95 SGLE/BR 6/RM A/R"
+    },
+    {
+     "step": "3. How much tax will I pay?",
+     "asked": "How much tax will I pay?",
+     "answer": "7800 BEACH DR parcel 39W034012\nRECORDED IN THE 2026 AND 2027 ROLLS\n\nComputed tax on the 2027 roll (your next bill, due early 2027): $911 at 133.48 mills, after a homestead reduction of $915 [S31].\n\nComputed tax on the 2026 roll (bills that were due early 2026): $902, from 131.99 total mills, after a homestead reduction of $904. Taxable assessed value: $6,180 [S30].\n\nCALCULATED BY THE NAVIGATOR\n\nThe 2027 file was filed Sept. 4, 2026, before the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33]. If those mills are added on top, this bill would rise by about $25 to $55 a year (4.039 × $6,180 taxable to × $13,680 assessed, depending on how much homestead reduces them ÷ 1,000). I don't know the final rates, so treat this as a range, not your bill.\n\nCALCULATED BY THE NAVIGATOR\n\nCheck: $13,680 assessed × 131.99 mills ÷ 1,000 = $1,806, − $904 homestead reduction = $902. Matches the recorded amount.\n\nWHAT IT MEANS\n\nHomestead reduces every levy except the police and fire millages \"without homestead exemption\" (11.51 mills), so you still pay those on the first $7,500 [S30]. These totals don't include special-district fees such as the Downtown Development District or neighborhood security districts, which are billed separately [S17]. Your actual bill and due date come from the Bureau of the Treasury; 2026 bills were due Feb. 28, 2026, and the 2027 due date hasn't been announced [S35].\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll); 2027 figures: Louisiana Tax Commission, Orleans Parish 2027 tax roll, filed Sept. 4, 2026 (stax.latax.la.gov/TaxRollsFolder/2026). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS17 Bureau of Governmental Research — About Your Property Taxes secondary\nS35 City of New Orleans — 2026 property tax bills available, due Feb. 28, 2026 (Jan. 25, 2026)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "4. Own follow-up",
+     "asked": "will my taxes go up next year",
+     "answer": "7800 BEACH DR parcel 39W034012\nRECORDED IN THE 2026 AND 2027 ROLLS\nMarket value\t$135,100 → $135,100\t2026 → 2027 roll\nTaxable assessed value\t$6,180 → $6,180\t2026 → 2027 roll\nTotal mills\t131.99 → 133.48\tLTC millage files\nComputed tax\t$902 → $911\tLTC millage files\nCALCULATED BY THE NAVIGATOR\n\nMarket value didn't change. Computed tax changed by +$9, because the total millage changed (131.99 → 133.48).\n\nCALCULATED BY THE NAVIGATOR\n\nThe 2027 file was filed Sept. 4, 2026, before the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33]. If those mills are added on top, this bill would rise by about $25 to $55 a year (4.039 × $6,180 taxable to × $13,680 assessed, depending on how much homestead reduces them ÷ 1,000). I don't know the final rates, so treat this as a range, not your bill.\n\nWHAT IT MEANS\n\nCompared by parcel ID 39W034012. Values from the last reappraisal (market as of Jan. 1, 2023) are used for tax years 2024 through 2027 [S15][S32], so 98% of parcels keep the same value on the 2027 roll [S31]. Between reappraisals a value can still change for a sale, construction, demolition, damage or remodeling [S15]. On the East Bank the total millage rises because the levee district's rate goes from 10.79 to 12.28 mills. The four-year pattern points to tax year 2028 for the next reappraisal (my inference; confirm with the Assessor). I can't compare with 2025: that roll isn't available to me.\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll); 2027 figures: Louisiana Tax Commission, Orleans Parish 2027 tax roll, filed Sept. 4, 2026 (stax.latax.la.gov/TaxRollsFolder/2026). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS15 La. Legislative Auditor — Tax Year 2024 Quadrennial Reappraisal, Orleans Parish Assessor (Dec. 2023)\nS32 New Orleans City Council — Councilmember Green on assessments vs. taxes: 2024–27 values as of Jan. 1, 2023 (July 2023)\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "5. Should I appeal? + hand-off note",
+     "asked": "Should I appeal my assessment?",
+     "answer": "That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation.\n\nHere is what your record shows:\n\n7800 BEACH DR parcel 39W034012\nRECORDED IN THE 2026 ROLL\n\nAssessed value: $13,680 (land $1,510 + buildings $12,170). Field: Total Assessed Value.\n\nCALCULATED BY THE NAVIGATOR\n\n$13,680 ÷ $135,100 market value = 10.1%.\n\nWHAT IT MEANS\n\nLouisiana assesses land and residential buildings at 10% of market value and other buildings, such as commercial ones, at 15% [S1]. Your record shows an assessment freeze, so the assessed value is held at its frozen level instead of being set at 10% of the current market value. That's why the ratio isn't exactly 10% [S7].\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS1 La. Const. Art. VII §18 (ratios, reappraisal every four years, phase-in, special assessment level)\nS7 Orleans Parish Assessor — Homestead & SAL\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person",
+     "note": "Question for: Orleans Parish Assessor's Office first (informal review), then the Board of Review\nDate: December 2, 2026\nProperty: 7800 BEACH DR (parcel 39W034012), 2026 roll\nMy question: Should I appeal my assessment?\nWhat the NOLA Assessment Navigator (not an official tool) told me: That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation. Here is what your record shows: 7800 BEACH DR parcel 39W034012 RECORDED IN THE 2026 ROLL Assessed value: $13,680 (land $1,510 + buildings $12,170). Field: Total Assessed Value. CALCULATED BY THE NAVIGATOR $13,680 ÷ $135,100 market value = 10.1%. WHAT IT MEANS Louisiana assesses land and residential buildings at 10% of market value and…\nWhat I still need to know: "
+    }
+   ],
+   "dashboard": {
+    "first": "t-assess",
+    "assess": "✓ Homestead\n✓ Assessment freeze\nAssessment freeze in place (value held)\nMARKET VALUE\n$135,100\nLand $15,100 · buildings $120,000\n→\nASSESSED VALUE\n$13,680\nAssessment freeze in place (value held)\n− $7,500\nTAXABLE VALUE\n$6,180\nHomestead exemption $7,500\n× mills\n2026 TAX\n$902\n131.99 mills, less $904 homestead reduction · checks to the cent\n\n2027 roll: market value unchanged at $135,100 (2027 isn't a reappraisal year). Tax as filed: $911, before the Nov. 5 roll-forward [S31].\n\nRecorded in the Louisiana Tax Commission rolls; the tax check is calculated by the Navigator [S1][S30][S31].\n\nThink the value is wrong?\n\nStatus: the appeal window for the 2027 roll closed at 4 p.m. on Thursday, Aug. 20, 2026 [S4]. The next window, for the 2028 roll, should open in summer 2027 (it usually runs mid-July to mid-August) [S4][S5]. The exact dates haven't been announced, so I don't know them yet.\n\nExplain my assessment\nHow to appeal",
+    "map": "Parcel positions from the roll's census match. Click a marker to compare it.",
+    "mini": true,
+    "similar": 5
+   },
+   "errors": [],
+   "checks": [
+    {
+     "what": "step 1 answer",
+     "ok": true
+    },
+    {
+     "what": "step 4 answer",
+     "ok": true
+    },
+    {
+     "what": "step 5 answer",
+     "ok": true
+    },
+    {
+     "what": "found the right property",
+     "ok": true
+    },
+    {
+     "what": "dashboard opens on the assessment",
+     "ok": true
+    },
+    {
+     "what": "appeal: no advice, hand-off note written",
+     "ok": true
+    },
+    {
+     "what": "no page errors",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "persona": {
+    "n": 5,
+    "who": "Housing counselor helping a client in the 7th Ward",
+    "id": "37W104423",
+    "first": "my client says her property tax bill more than doubled, what could cause that",
+    "typed": "1609 marais",
+    "own": "why does the 2027 tax jump so much for this house",
+    "expect": {
+     "0": "Why a tax bill is high",
+     "2": "no homestead exemption on this parcel[\\s\\S]*\\$904 of the \\$1,692 increase",
+     "3": "\\$7,500 → \\$0"
+    }
+   },
+   "steps": [
+    {
+     "step": "1. Own question",
+     "asked": "my client says her property tax bill more than doubled, what could cause that",
+     "answer": "Why a tax bill is high, or jumped\n\nThe bill is figured the same way for everyone: market value × 10% for a home (15% for commercial buildings) = assessed value; minus exemptions such as the $7,500 homestead = taxable value; × the millage ÷ 1,000 = the tax [S1][S11]. The 2026 rate is 131.99 mills on the East Bank and 132.01 in Algiers [S30].\n\nThe usual reasons a bill is high or suddenly jumps:\n\nA missing or removed exemption. Losing homestead adds about $904 a year at 2026 rates, which can double a small bill [S2][S30]. A dropped assessment freeze (owners 65 and older) or veteran exemption does the same [S7].\nA new value at reappraisal. Values were reset for 2024 (as of Jan. 1, 2023) and hold through 2027; between reappraisals they change only for sales, construction or damage [S15].\nHigher millage. For 2027 the East Bank levee millage rises from 10.79 to 12.28 [S31], and the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33].\nCharges billed on top, such as the Downtown Development District or a neighborhood security district [S11][S17], and 1% a month interest on a late bill [S12].\n\nTo see which one applies, look up the property: I'll show its record for both years, and \"What changed?\" names the cause the record shows. If an exemption disappeared, contact the Assessor's Office quickly.\n\nSOURCES\nS1 La. Const. Art. VII §18 (ratios, reappraisal every four years, phase-in, special assessment level)\nS11 City of New Orleans Treasury — Millages: How Taxes are Calculated (2026 millage table: 121.20 mills citywide)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS2 La. Const. Art. VII §20 (homestead exemption)\nS7 Orleans Parish Assessor — Homestead & SAL\nS15 La. Legislative Auditor — Tax Year 2024 Quadrennial Reappraisal, Orleans Parish Assessor (Dec. 2023)\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS17 Bureau of Governmental Research — About Your Property Taxes secondary\nS12 City of New Orleans Treasury — FAQ\n\nWant your own numbers? Find your property in the box above (address or parcel ID). I'll answer this question for it as soon as you pick it.\n\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "2. Find the property",
+     "asked": "1609 marais",
+     "answer": "found (1 match listed) → 1609 MARAIS ST Residential · District 3, Ward 7W · New Marigny 7th Ward · Market value $169,000 · Parcel 37W104423 SQ 500 LOT 5 OR 21 MARAIS 35 OVER 31 X 128 OVER VAR WD/FR SGLE 8/RMS S/R GAR SEE E RECORD"
+    },
+    {
+     "step": "3. How much tax will I pay?",
+     "asked": "How much tax will I pay?",
+     "answer": "1609 MARAIS ST parcel 37W104423\nRECORDED IN THE 2026 AND 2027 ROLLS\n\nComputed tax on the 2027 roll (your next bill, due early 2027): $3,019 at 133.48 mills [S31].\n\nComputed tax on the 2026 roll (bills that were due early 2026): $1,327, from 131.99 total mills, after a homestead reduction of $904. Taxable assessed value: $9,400 [S30].\n\nWHAT CHANGED ON THE 2027 ROLL\n\nThe 2027 roll has no homestead exemption on this parcel (the 2026 roll had $7,500). Losing it accounts for about $904 of the $1,692 increase; the 2027 roll also changes the market value from $169,000 to $226,200. The roll doesn't say why the exemption is gone; the Assessor's Office can tell you, and if the owner still lives there, ask how to get it back quickly [S30][S31].\n\nCALCULATED BY THE NAVIGATOR\n\nThe 2027 file was filed Sept. 4, 2026, before the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33]. If those mills are added on top, this bill would rise by about $91 a year (4.039 × $22,620 taxable ÷ 1,000). I don't know the final rates, so treat this as a range, not your bill.\n\nCALCULATED BY THE NAVIGATOR\n\nCheck: $16,900 assessed × 131.99 mills ÷ 1,000 = $2,231, − $904 homestead reduction = $1,327. Matches the recorded amount.\n\nWHAT IT MEANS\n\nHomestead reduces every levy except the police and fire millages \"without homestead exemption\" (11.51 mills), so you still pay those on the first $7,500 [S30]. These totals don't include special-district fees such as the Downtown Development District or neighborhood security districts, which are billed separately [S17]. Your actual bill and due date come from the Bureau of the Treasury; 2026 bills were due Feb. 28, 2026, and the 2027 due date hasn't been announced [S35].\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll); 2027 figures: Louisiana Tax Commission, Orleans Parish 2027 tax roll, filed Sept. 4, 2026 (stax.latax.la.gov/TaxRollsFolder/2026). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nS30 Louisiana Tax Commission — Orleans 2026 tax roll files, incl. millage by parcel (posted Nov. 2025)\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS17 Bureau of Governmental Research — About Your Property Taxes secondary\nS35 City of New Orleans — 2026 property tax bills available, due Feb. 28, 2026 (Jan. 25, 2026)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "4. Own follow-up",
+     "asked": "why does the 2027 tax jump so much for this house",
+     "answer": "1609 MARAIS ST parcel 37W104423\nRECORDED IN THE 2026 AND 2027 ROLLS\nMarket value\t$169,000 → $226,200\t2026 → 2027 roll\nHomestead exemption\t$7,500 → $0\t2026 → 2027 roll\nTaxable assessed value\t$9,400 → $22,620\t2026 → 2027 roll\nTotal mills\t131.99 → 133.48\tLTC millage files\nComputed tax\t$1,327 → $3,019\tLTC millage files\nCALCULATED BY THE NAVIGATOR\n\nMarket value changed by +$57,200 (+33.8%). Computed tax changed by +$1,692. What changed: the homestead exemption was removed; the market value changed (+$57,200); the total millage changed (131.99 → 133.48).\n\nCALCULATED BY THE NAVIGATOR\n\nThe 2027 file was filed Sept. 4, 2026, before the City Council approved a partial roll-forward of 4.039 mills on Nov. 5, 2026 [S33]. If those mills are added on top, this bill would rise by about $91 a year (4.039 × $22,620 taxable ÷ 1,000). I don't know the final rates, so treat this as a range, not your bill.\n\nWHAT IT MEANS\n\nCompared by parcel ID 37W104423. Values from the last reappraisal (market as of Jan. 1, 2023) are used for tax years 2024 through 2027 [S15][S32], so 98% of parcels keep the same value on the 2027 roll [S31]. Between reappraisals a value can still change for a sale, construction, demolition, damage or remodeling [S15]. On the East Bank the total millage rises because the levee district's rate goes from 10.79 to 12.28 mills. The four-year pattern points to tax year 2028 for the next reappraisal (my inference; confirm with the Assessor). I can't compare with 2025: that roll isn't available to me.\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll); 2027 figures: Louisiana Tax Commission, Orleans Parish 2027 tax roll, filed Sept. 4, 2026 (stax.latax.la.gov/TaxRollsFolder/2026). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS33 Fox 8 — City Council approves millage roll-forward (Nov. 5, 2026) secondary\nS15 La. Legislative Auditor — Tax Year 2024 Quadrennial Reappraisal, Orleans Parish Assessor (Dec. 2023)\nS32 New Orleans City Council — Councilmember Green on assessments vs. taxes: 2024–27 values as of Jan. 1, 2023 (July 2023)\nS31 Louisiana Tax Commission — Orleans 2027 tax roll files (filed Sept. 4, 2026)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person"
+    },
+    {
+     "step": "5. Should I appeal? + hand-off note",
+     "asked": "Should I appeal my assessment?",
+     "answer": "That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation.\n\nHere is what your record shows:\n\n1609 MARAIS ST parcel 37W104423\nRECORDED IN THE 2026 ROLL\n\nAssessed value: $16,900 (land $4,100 + buildings $12,800). Field: Total Assessed Value.\n\nCALCULATED BY THE NAVIGATOR\n\n$16,900 ÷ $169,000 market value = 10%.\n\nWHAT IT MEANS\n\nLouisiana assesses land and residential buildings at 10% of market value and other buildings, such as commercial ones, at 15% [S1]. Your assessed value is exactly 10% of market value, which is the rule for land and homes.\n\nSource: Louisiana Tax Commission, Orleans Parish 2026 tax roll (LTC Expanded Real Estate Roll). Parcel record as published; values as of 01/01/2023. LTC tax rolls\n\nSOURCES\nS1 La. Const. Art. VII §18 (ratios, reappraisal every four years, phase-in, special assessment level)\nTalk to a person:\nOrleans Parish Assessor's Office, City Hall, 1300 Perdido St., Room 4E01. Appraiser appointments: (504) 754-8811. nolaassessor.com\nBoard of Review (City Council): council.nola.gov\nTax bills and payments: nola.gov/property-tax\nFree legal help: Southeast Louisiana Legal Services, slls.org\nPrepare a note to hand this to a person",
+     "note": "Question for: Orleans Parish Assessor's Office first (informal review), then the Board of Review\nDate: December 2, 2026\nProperty: 1609 MARAIS ST (parcel 37W104423), 2026 roll\nMy question: Should I appeal my assessment?\nWhat the NOLA Assessment Navigator (not an official tool) told me: That's a decision for you, and I can't give legal or tax advice. I can explain how the process works, and a person at the offices below can look at your situation. Here is what your record shows: 1609 MARAIS ST parcel 37W104423 RECORDED IN THE 2026 ROLL Assessed value: $16,900 (land $4,100 + buildings $12,800). Field: Total Assessed Value. CALCULATED BY THE NAVIGATOR $16,900 ÷ $169,000 market value = 10%. WHAT IT MEANS Louisiana assesses land and residential buildings at 10% of market value and …\nWhat I still need to know: "
+    }
+   ],
+   "dashboard": {
+    "first": "t-assess",
+    "assess": "✓ Homestead\nNo freeze\nResidential: 10% of market value\nMARKET VALUE\n$169,000\nLand $41,000 · buildings $128,000\n× 10%\nASSESSED VALUE\n$16,900\nResidential: 10% of market value\n− $7,500\nTAXABLE VALUE\n$9,400\nHomestead exemption $7,500\n× mills\n2026 TAX\n$1,327\n131.99 mills, less $904 homestead reduction · checks to the cent\n\n2027 roll: market value changes from $169,000 to $226,200 (+33.8%); homestead removed. Tax as filed: $3,019, before the Nov. 5 roll-forward [S31].\n\nRecorded in the Louisiana Tax Commission rolls; the tax check is calculated by the Navigator [S1][S30][S31].\n\nThink the value is wrong?\n\nStatus: the appeal window for the 2027 roll closed at 4 p.m. on Thursday, Aug. 20, 2026 [S4]. The next window, for the 2028 roll, should open in summer 2027 (it usually runs mid-July to mid-August) [S4][S5]. The exact dates haven't been announced, so I don't know them yet.\n\nExplain my assessment\nHow to appeal",
+    "map": "Parcel positions from the roll's census match. Click a marker to compare it.",
+    "mini": true,
+    "similar": 5
+   },
+   "errors": [],
+   "checks": [
+    {
+     "what": "step 1 answer",
+     "ok": true
+    },
+    {
+     "what": "step 3 answer",
+     "ok": true
+    },
+    {
+     "what": "step 4 answer",
+     "ok": true
+    },
+    {
+     "what": "found the right property",
+     "ok": true
+    },
+    {
+     "what": "dashboard opens on the assessment",
+     "ok": true
+    },
+    {
+     "what": "appeal: no advice, hand-off note written",
+     "ok": true
+    },
+    {
+     "what": "no page errors",
+     "ok": true
+    }
+   ]
+  }
+ ]
+}

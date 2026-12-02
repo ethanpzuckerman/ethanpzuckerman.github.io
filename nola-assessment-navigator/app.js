@@ -106,7 +106,7 @@
   const fixedTokens = text => tokens(text).map(fix);
 
   // Everyday words that never signal a new topic.
-  const COMMON = new Set(("about above after again against also always another anyone anything around back because before being below best better between both bring came come comes coming could didn doesn doing done down each else even ever every everyone except first found from gave give given goes going gone good great happen happens help here into keep last least less make makes many maybe mean means might more most much must never next none only other others over people really right said same says seem should since some someone something soon still such sure take than that them then these they thing things think those though through told under until upon very wait well went were what whatever when whether which while whom whose will with within without would wrong year years your yours worth says said whats what's dont don't gotta wanna gonna husband wife spouse mother father mom dad son daughter kids family myself yourself long time yeah yes nope okay sure guess wondering curious quick question questions explain simple simply exactly basically actually literally".split(" ")));
+  const COMMON = new Set(("about above after again against also always another anyone anything around back because before being below best better between both bring came come comes coming could didn doesn doing done down each else even ever every everyone except first found from gave give given goes going gone good great happen happens help here into keep last least less make makes many maybe mean means might more most much must never next none only other others over people really right said same says seem should since some someone something soon still such sure take than that them then these they thing things think those though through told under until upon very wait well went were what whatever when whether which while whom whose will with within without would wrong year years your yours worth says said whats what's dont don't gotta wanna gonna husband wife spouse mother father mom dad son daughter kids family client clients customer customers neighbor neighbors neighbour myself yourself long time yeah yes nope okay sure guess wondering curious quick question questions explain simple simply exactly basically actually literally".split(" ")));
 
   function unknownTerms(question) {
     // Capitalized words after the first are usually names (streets, neighborhoods), so skip them.
@@ -409,6 +409,10 @@
     if (!rec) return;
     await ensureMeta();
     selected = rec;
+    // Parcels the data doesn't place get an approximate location, so area and ZIP answers still work (lookup.approx).
+    if (typeof rec.lat !== "number" && lookup && lookup.approx && !rec._approx) {
+      try { const ap = await lookup.approx(rec); if (ap) rec._approx = ap; } catch (e) { /* answers say they don't know */ }
+    }
     const bar = document.getElementById("selected");
     bar.hidden = false;
     bar.querySelector(".sel-text").innerHTML = `Selected: <strong>${escapeHtml(rec.a)}</strong> · parcel ${escapeHtml(rec.id)} · 2026 roll`;

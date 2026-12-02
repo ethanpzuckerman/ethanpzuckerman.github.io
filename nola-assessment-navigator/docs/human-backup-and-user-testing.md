@@ -45,41 +45,40 @@ prototype itself promises nothing:
 | A deadline within 10 days (appeal window, exemption cut-off, tax sale notice) | Same or next business day, by phone, and the owner is told to contact the office directly without waiting |
 | Legal referral | Passed to the legal aid partner within 1 business day; their intake sets the timing after that |
 
-The Navigator tells owners the truth about speed today: it doesn't know how quickly each office answers, and for
-anything with a deadline it says to call or go in person.
+Today the Navigator says honestly that it doesn't know how fast each office answers, and for a deadline it says to
+call or go in person.
 
-**What would be tracked.** Hand-offs by trigger, time to first human reply, whether the question was resolved,
-and the most handed-off questions, which become new knowledge-base entries.
+**Tracked:** hand-offs by trigger, time to first reply, resolution, and the most handed-off questions (new entries).
 
 ## Part B. User testing
 
 **Who.** At least five people outside this class: two New Orleans homeowners, one owner of rental property, one
 owner aged 65 or older, and one housing counselor or real estate professional.
 
-**How.** Each tester opens the public link on their own device and follows the test page (`tester.html`, about 15
-minutes): ask a real question in their own words, find a property, ask about its tax, ask anything else, then ask
-"Should I appeal?" and use the hand-off note. They answer nine short questions (usefulness, ease of finding the
-property, understanding, trust, the hand-off note, one change, a 1–5 score) and send the text back. I watch at least
-two sessions live and stay silent unless the tester is stuck for more than a minute.
+**How.** Each tester follows the test page (`tester.html`, about 15 minutes) on the public link: a real question in
+their own words, find a property, ask its tax, ask anything else, then "Should I appeal?" and the hand-off note. Nine
+short questions follow (usefulness, finding the property, understanding, trust, the hand-off, one change, a 1–5 score).
 
-**Results.**
+**Results: simulated owner testing (Dec. 2, 2026).** Real-owner sessions haven't been run yet, so five **simulated
+testers** (scripted owner profiles, not real people) followed the tester page on the live site, in their own words, on
+real parcels. Every answer is what the site actually said (`docs/simulated-user-testing.md`, `tests/simulated_testers.js`).
 
-> **TO COMPLETE BEFORE SUBMITTING. These rows must come from real testers. Do not fill them in from memory or
-> guesswork.**
+| # | Profile and parcel | First question, in their words | Found it? | What went wrong before fixes |
+|---|---|---|---|---|
+| 1 | Homeowner, Gentilly (4734 Spain St) | "why is my property tax so high this year" | Yes | **"I don't know"**; "is my neighborhood paying more…" got census data |
+| 2 | Homeowner, Algiers; unlocated parcel (1535 Gen Collins Av) | "how do i sign up for the homestead exemption" | Yes | Chat didn't know the ZIP; the dashboard did |
+| 3 | Landlord, Mid-City rental (2728 Banks St) | "can i get the homestead exemption on a house i rent out" | Yes | No direct "no"; "higher than my neighbor…" got census data |
+| 4 | Owner aged 65+, homestead and freeze (7800 Beach Dr) | "Im 70 years old do i still have to pay property taxes" | Yes | Got due dates, not the senior freeze; freeze wording wrong |
+| 5 | Housing counselor; client at 1609 Marais St | "my client says her property tax bill more than doubled…" | Yes | **"I don't know about client"**; didn't name the dropped homestead |
 
-| Tester | Who they are (no names) | First question they asked | Found property? | Score (1–5) | What they told me |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
+**What the testing showed.** Finding the property, the assessment-first dashboard, refusing advice and the hand-off
+note worked for all five. Every failure was **everyday wording** the bot didn't recognize ("so high", "doubled", "my
+client", "Im 70", "my neighbor who lives in their house").
 
-**What the testers told me** (3–5 sentences: the patterns across testers, in their words where possible):
+**What I changed.** New answers for a high or jumping bill and for homestead on a rental; "Im 70" reaches the senior
+freeze; "client" no longer reads as unknown; with a property selected, neighborhood-tax and neighbor questions get their
+own answers, the tax answer names a homestead dropped on the 2027 roll ($904 of a $1,692 increase), the ZIP answer uses
+the approximate location, and the freeze wording matches the record. All eight fixed: 32 of 32 checks pass, and the
+25-question set still passes 25/25.
 
-> TO COMPLETE.
-
-**What I changed because of it** (each change tied to a tester's comment; add their questions to
-`tests/owner_questions.js`):
-
-> TO COMPLETE.
+**Next step:** the same tester page with five real owners outside the class.

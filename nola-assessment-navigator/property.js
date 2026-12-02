@@ -199,8 +199,10 @@ ${g.dt != null && dt != null ? row("Tax change, 2026 → 2027", `middle ${sgn(g.
   const spct = v => (v > 0 ? "+" : v < 0 ? "−" : "") + (Math.abs(v) * 100).toFixed(1) + "%";
 
   function zipOf(r, meta) {
-    const z = meta.zhvi && r.bg ? meta.zhvi.tract[r.bg.slice(0, 11)] : null;
-    return z ? { zip: z[0], share: z[1], z: meta.zhvi.zips[z[0]] } : null;
+    // Parcels the data doesn't place use their approximate location's block group (app.js sets r._approx).
+    const bg = r.bg || (r._approx && r._approx.bg) || null;
+    const z = meta.zhvi && bg ? meta.zhvi.tract[bg.slice(0, 11)] : null;
+    return z ? { zip: z[0], share: z[1], z: meta.zhvi.zips[z[0]], approx: !r.bg } : null;
   }
 
   function marketAnswer(r, meta) {
@@ -214,7 +216,7 @@ ${g.dt != null && dt != null ? row("Tax change, 2026 → 2027", `middle ${sgn(g.
     }
     const z = hit.z;
     return [
-      block("recorded", `<p>ZIP code area: <strong>${esc(hit.zip)}</strong>. The roll has no ZIP for the property, so I use its census tract: ${Math.round(hit.share * 100)}% of that tract's land is in ${esc(hit.zip)} <cite>S38</cite><cite>S41</cite>.${hit.share < 0.6 ? " The tract is split between ZIP codes, so check that this is yours." : ""}</p>
+      block("recorded", `<p>ZIP code area: <strong>${esc(hit.zip)}</strong>. The roll has no ZIP for the property, so I use its census tract: ${Math.round(hit.share * 100)}% of that tract's land is in ${esc(hit.zip)} <cite>S38</cite><cite>S41</cite>.${hit.share < 0.6 ? " The tract is split between ZIP codes, so check that this is yours." : ""}${hit.approx ? " <strong>Approximate:</strong> the data doesn't place this parcel, so the census tract comes from the nearest located house on the same street or the center of its neighborhood. Check that the ZIP is yours." : ""}</p>
 <table class="ptable">
 ${row("Typical home value, " + month(Z.base), usd(z.base), "Zillow Home Value Index")}
 ${row("Typical home value, " + month(Z.latest), `<strong>${usd(z.now)}</strong>`, "Zillow Home Value Index")}
@@ -268,11 +270,15 @@ ${row("Race and ethnicity", `${share(B.bl)} Black, ${share(B.wh)} white, ${share
     { id: "right", re: /\b(wrong|incorrect|mistake|error|too high|not right|isn'?t right|unfair|overvalued|over-?assessed)\b/i },
     // Layer 3: how this parcel sits among similar parcels in its area.
     // Layer 3, outside data: how home values in the parcel's ZIP have moved since the roll's valuation date (Zillow).
+    // "Why is my tax higher than my neighbor's?" Usually homestead; answered from this record.
+    { id: "neighbor", re: /\b(higher|more|bigger|less|lower) than (my |the )?neighbou?rs?\b|\bneighbou?rs?\b[^?]*\b(lives?|living|homestead|their (own )?(house|home)|pays?|paying)\b/i },
+    // "Is my neighborhood paying more than other parts of the city?"
+    { id: "hoodtax", re: /\b(neighbou?rhoods?|area|part of (the )?(town|city))\b[^?]*\b(pay(s|ing)?|tax(es)?|bills?)\b[^?]*\b(other|rest of|more|less|than|compared?)\b|\b(pay(s|ing)?|tax(es)?)\b[^?]*\b(other (parts|neighbou?rhoods|areas)|rest of (the )?(city|town))\b/i },
     { id: "market", re: /\b(zillow|zestimate|home prices?|house prices?|housing market|real estate market|market (trend|trends|is doing|changed|dropped|went|has)|prices? (have |has )?(dropp|fall|fell|going|gone|risen|rose)|values? (have |has )?(dropp|fall|fell|risen|rose) (in|around|since)|since 2023|zip ?code|my zip)\b/i },
     { id: "area", re: /\b(neighbou?rs'?|my area|the area|this area|nearby (homes|houses|properties|values)|other (homes|houses|properties|parcels)|similar (homes|houses|properties|parcels)|(homes|houses|properties) like mine|compared? (to|with) (others|other|my neighbou?rhood|the neighbou?rhood|similar)|market context|typical)\b/i },
     // Where the parcel is and what its census block group looks like, never who owns it.
     { id: "place", re: /\b(neighbou?rhood|census|demographics?|block group|who lives|population|median income|household income|poverty|renters?|race|racial|ethnic(ity)?|community|where is (it|this|my (house|home|property))|map|located|location|tract)\b/i },
-    { id: "compare", re: /\b(2025|last year|previous year|prior year|change[ds]?|went up|go(ing|ne)? up|increase[ds]?|decrease[ds]?|went down|go(ing)? down|compared?|year over year|2026 (to|vs\.?|and) 2027)\b/i },
+    { id: "compare", re: /\b(2025|last year|previous year|prior year|change[ds]?|jump(s|ed)?|spike[ds]?|doubled|went up|go(ing|ne)? up|increase[ds]?|decrease[ds]?|went down|go(ing)? down|compared?|year over year|2026 (to|vs\.?|and) 2027)\b/i },
     { id: "tax", re: /\b(tax(es)? (bill|owe|due|amount|estimate)|how much (tax|will i (pay|owe)|do i (pay|owe)|are my taxes|is my (tax|bill))|estimate|my (\d{4} )?(tax )?bill|(next|upcoming|2027|2026) (tax )?bill|bill (be|for 2027|next year)|property tax(es)?\b.*\b(how much|estimate)|millage|mills|what (are|is) my (\d{4} )?tax(es)?)/i },
     { id: "taxable", re: /\btaxable\b|\bwhy (is|are) my (tax(es)?|taxable).*\b(zero|0|nothing)\b/i },
     { id: "homestead", re: /\bhomestead\b/i },
@@ -331,7 +337,8 @@ ${row("Race and ethnicity", `${share(B.bl)} Black, ${share(B.wh)} white, ${share
         const text = {
           "10": "Your assessed value is exactly 10% of market value, which is the rule for land and homes.",
           "10/15": "Your assessed value is 10% of the land value plus 15% of the building value, the rule for commercial and other non-residential buildings.",
-          freeze: "Your record shows an assessment freeze, which is why the ratio can be below the usual 10% <cite>S7</cite>.",
+          freeze: ratio < 0.0995 ? "Your record shows an assessment freeze, which is why the ratio can be below the usual 10% <cite>S7</cite>."
+            : "Your record shows an assessment freeze, so the assessed value is held at its frozen level instead of being set at 10% of the current market value. That's why the ratio isn't exactly 10% <cite>S7</cite>.",
           mixed: `Here the land is assessed at 10% and the buildings at ${pct(r.imv ? r.iav / r.imv : 0)} (${usd(r.iav)} ÷ ${usd(r.imv)}), between the 10% residential rate and the 15% rate for other buildings. That pattern fits a building that is partly residential and partly commercial, but the roll doesn't show the split, so <strong>I don't know</strong> exactly how it was divided. The Assessor's Office can tell you.`
         }[rule] || "Your ratio doesn't match either usual rule, and <strong>I don't know why</strong>. Ask the Assessor's Office.";
         return out([
@@ -350,6 +357,24 @@ ${row("Race and ethnicity", `${share(B.bl)} Black, ${share(B.wh)} white, ${share
           block("explanation", `<p>Most millages are applied to the taxable value <cite>S11</cite>.${r.tx === 0 ? " A taxable value of $0 means your exemptions cover the whole assessed value for those millages; the police and fire millages without homestead exemption are the exception <cite>S30</cite>." : ""}</p>`)
         ]);
       }
+      case "neighbor": {
+        const ml = mills(r, meta, 2026);
+        const save = ml ? 7500 * (ml - NO_HS_MILLS) / 1000 : null;
+        return out([
+          block("recorded", r.hs ? `<p>This parcel has a homestead exemption of <strong>${usd(r.hs)}</strong> on the 2026 roll, and its computed 2026 tax is ${usd(r.t26)} <cite>S30</cite>.</p>`
+            : `<p>This parcel has <strong>no homestead exemption</strong> on the 2026 roll; its computed 2026 tax is ${usd(r.t26)} <cite>S30</cite>.</p>`),
+          !r.hs && save ? block("calculated", `<p>A home with the same assessed value that <strong>does</strong> have homestead pays about <strong>${usd(save)} less a year</strong>: $7,500 × (${ml.toFixed(2)} − ${NO_HS_MILLS} police and fire mills) ÷ 1,000. Homestead reduces every levy except those police and fire millages.</p>`) : "",
+          block("explanation", `<p>${r.hs ? "Since this home already has homestead, a neighbor's lower bill usually comes from a lower market value, an assessment freeze (owners 65 and older with an income limit) or another exemption." : "That's the most common reason: homestead is only for the home the owner lives in, so a neighbor who lives in their house gets it and a rental can't <cite>S2</cite><cite>S3</cite>. Other reasons a neighbor's bill differs: a different market value, an assessment freeze for owners 65 and older, or other exemptions."} I can't see your neighbor's record unless you look up their address; the dashboard's <strong>Compare</strong> puts two properties side by side.</p>`)
+        ]);
+      }
+      case "hoodtax": {
+        const h = neighborhood(r, meta);
+        if (!h) return out([block("missing", `<p><strong>I don't know.</strong> I couldn't find area figures for this parcel's type.</p>`)]);
+        return out([
+          block("calculated", `<p>Median computed 2026 tax for ${esc(h.kind)} in ${esc(h.label)}: <strong>${usd(h.area.t26)}</strong> (${h.area.n.toLocaleString("en-US")} parcels)${h.city && h.level !== "city" ? `; across New Orleans: <strong>${usd(h.city.t26)}</strong>` : ""}. This property: ${usd(r.t26)}.${h.rank ? ` That area's median is higher than in <strong>${Math.round(h.rank.below * 100)}%</strong> of ${h.rank.n} comparable areas, whose medians range from ${usd(h.range.lo)} to ${usd(h.range.hi)}.` : ""} <cite>S30</cite></p>`, "Calculated by the Navigator from the 2026 roll"),
+          block("explanation", `<p><strong>The rate is almost the same everywhere:</strong> ${h.mills ? h.mills + " mills for this parcel; " : ""}131.99 on the East Bank and 132.01 in Algiers in 2026 <cite>S11</cite><cite>S30</cite>. Differences between neighborhoods come from property values, how many owners have homestead, and special-district fees billed on top in some areas. Medians describe the area, not what this property should pay. The dashboard's <strong>Taxes in this neighborhood</strong> shows it as a chart.</p>`)
+        ]);
+      }
       case "tax": {
         if (typeof r.t26 !== "number") {
           return out([block("missing", `<p><strong>I don't know.</strong> No computed tax is recorded for this parcel in the roll's millage file. Your bill comes from the Bureau of the Treasury <cite>S27</cite>.</p>`)]);
@@ -361,6 +386,7 @@ ${row("Race and ethnicity", `${share(B.bl)} Black, ${share(B.wh)} white, ${share
         return out([
           block("recorded", upcoming27 ? `<p>${line27}</p><p>${line26}</p>${exemptNote(r)}` : `<p>${line26}</p>${line27 ? `<p>${line27}</p>` : ""}${exemptNote(r)}`, r.has27 ? "Recorded in the 2026 and 2027 rolls" : null),
           r.t26 < 0 || (r.has27 && r.t27 < 0) ? block("missing", `<p>The roll records a <strong>negative</strong> computed tax for this parcel, which a bill can't be. <strong>I don't know why</strong>; it may be a data error, so ask the Assessor's Office or the Bureau of the Treasury.</p>`) : "",
+          r.has27 && r.hs > 0 && r.h27 === 0 ? block("recorded", `<p><strong>The 2027 roll has no homestead exemption on this parcel</strong> (the 2026 roll had ${usd(r.hs)}). Losing it accounts for about ${usd(r.th26)} of the ${usd(r.t27 - r.t26)} increase${r.m27 !== r.tmv ? `; the 2027 roll also changes the market value from ${usd(r.tmv)} to ${usd(r.m27)}` : ""}. The roll doesn't say why the exemption is gone; the Assessor's Office can tell you, and if the owner still lives there, ask how to get it back quickly <cite>S30</cite><cite>S31</cite>.</p>`, "What changed on the 2027 roll") : "",
           upcoming27 ? rollForward(r) : "",
           taxCheck(r, ml),
           block("explanation", `<p>${r.hs ? `Homestead reduces every levy except the police and fire millages "without homestead exemption" (${NO_HS_MILLS} mills), so you still pay those on the first $7,500 <cite>S30</cite>. ` : ""}These totals <strong>don't include special-district fees</strong> such as the Downtown Development District or neighborhood security districts, which are billed separately <cite>S17</cite>. Your actual bill and due date come from the Bureau of the Treasury; 2026 bills were due Feb. 28, 2026, and the 2027 due date hasn't been announced <cite>S35</cite>.</p>`)

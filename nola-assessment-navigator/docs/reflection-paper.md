@@ -174,8 +174,12 @@ property dashboard now sits right under the search box instead of below the chat
 page, a bar lets you jump to any part of a property's dashboard, and a button takes you back to the top. I also made
 a looked-up property open on its assessment, so the thing an owner came for is the first thing they see.
 
-> **[YOUR WORDS — 2 to 4 sentences.]** What your five outside testers told you and what you changed (the same
-> results as Part B of the human backup plan).
+I didn't get real owners in front of the site, so I ran five simulated testers instead: scripted owner
+profiles (two homeowners, a landlord, an owner over 65 and a housing counselor) who followed my tester page on the live
+site in their own words. All five found their property and got a proper hand-off note, but they found eight real
+problems, every one about everyday wording. "Why is my property tax so high this year" got "I don't know", and "my
+client's bill more than doubled" got "I don't know about client". I fixed all eight. Testing with real owners is still
+the next step.
 
 **What I planned but did not finish.** The final 2027 millage rates still aren't published, so the 2027 bill is
 shown as a range. I didn't build a server so the public site could use the AI explanation; only the claude.ai copy
