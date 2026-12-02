@@ -158,8 +158,8 @@ My final draft (Nov. 15) had Layers 1 and 2 working and an early Layer 3. Since 
   - a link to the City's official bill
 - **Every parcel gets a full dashboard,** including the 14% the data doesn't place, at a labeled approximate
   location.
-- **Two new answers:** "Do taxes differ by neighborhood?" and "Where can I see my official bill?" (35 entries,
-  42 sources).
+- **Four new answers:** "Do taxes differ by neighborhood?", "Where can I see my official bill?", "Why is my bill so
+  high (or why did it jump)?" and "Can I get homestead on a rental?" (37 entries, 42 sources).
 - **A professional, easier-to-use site.** I asked for it to look like a real website. The agent researched design
   systems (U.S. Web Design System, GOV.UK), Zillow and Redfin, and Webby-winning government sites, and documented
   every pattern it borrowed. Later I asked for X.com's visual style. The dashboard sits under the search box, with
