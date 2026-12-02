@@ -123,8 +123,13 @@ Parts 1 and 2 (the tax example, the reappraisal claim, the sign-in problem, the 
 work more than any tool did: since then, every fact in the instruction file records which source was actually read
 and on what date.
 
-> **[YOUR WORDS — 3 to 5 sentences.]** What you will take from the course beyond this project: a lecture, reading,
-> guest speaker or classmate's project that changed how you think about AI in real estate. Only you can write this.
+What I'll take from the course beyond this project is the order of the work. The course had us write the
+instruction file, with its rules, sources and data notes, before we wrote any code, and at first that felt like
+paperwork. By the end it was the most important file in the project: every time the AI drifted, the fix was a
+clearer rule, not a better prompt. The in-class feedback also taught me to look at the tool from the owner's side.
+Small things like suggesting street names while someone types, or a plain caution next to a Zillow number, mattered
+more to a real person than another feature. I expect to use AI in real estate work, and I'll start the same way:
+write down what it must never do, then let it work.
 
 **Lessons I'll keep.**
 1. **A citation is not verification.** Did someone open the page and read the sentence?
