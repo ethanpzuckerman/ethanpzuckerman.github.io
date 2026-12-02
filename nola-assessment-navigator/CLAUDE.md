@@ -860,10 +860,10 @@ Feedback on Parts 1 and 2 is kept here so the agent doesn't reintroduce a correc
 
 | Requirement | Where | Status |
 |---|---|---|
-| 1. Layer 3 from outside data + final CLAUDE.md | Zillow ZIP trends (`pipeline/zillow_zip.py`, `property.js` "market", `kb.js` `market-trend`), citywide sales-ratio answer (`kb.js` `sales-ratio`), census neighborhood and area comparison (already live); this file | Done |
-| 2. Test set: 25 real-world owner questions | `tests/owner_questions.js`, `docs/test-set-25.md`: expected answers written first; first run 19/25 fully correct, 25/25 after six fixes | Done |
+| 1. Layer 3 from outside data + final CLAUDE.md | Zillow ZIP trends (`pipeline/zillow_zip.py`, monthly chart in the dashboard, `property.js` "market", `kb.js` `market-trend`), citywide sales-ratio answer, census neighborhood and area comparison, neighborhood tax comparison, similar properties and compare, map; the property dashboard (§6) opening with the assessment; this file | Done (Dec. 1) |
+| 2. Test set: 25 real-world owner questions | `tests/owner_questions.js`, `docs/test-set-25.md`: expected answers written first; first run 19/25 fully correct, 25/25 after six fixes; re-run on the public site Dec. 2: 25/25 | Done |
 | 3. Human backup plan and user testing (2 pages) | `docs/human-backup-and-user-testing.md`; hand-off note in the app (`app.js` `handoffHtml`); `tester.html` | Plan and tools done. **The five outside testers' results must be filled in by the owner: never invent them** |
-| 4. Reflection paper | `docs/reflection-paper.md` | Complete, built from the project record. The owner reads it closely before the oral exam and changes anything that isn't how they'd say it |
+| 4. Reflection paper (3–5 pages) | `docs/reflection-paper.md` → `docs/Final 4 - Reflection Paper.pdf` (5 pages) | Rewritten Dec. 2 from the project record: where AI helped / failed, what I learned, changes since the final draft. **Three [YOUR WORDS] spaces (course lessons, Nov. 16 demo feedback, tester results) must be written by the owner**; keep it within 5 pages |
 | 5. OralExam.ai interview | `docs/oral-exam-prep.md` | The owner does the interview |
 
 **Added from instructor comments in class (Nov. 4 and 9 recordings):** address suggestions while typing; a

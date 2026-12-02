@@ -213,7 +213,7 @@ Word for word, as the page shows them. Source tags like [S15] are links in the p
 > 
 > The City of New Orleans Bureau of the Treasury sends bills and collects payment. The Assessor sets values but doesn't collect taxes [S12][S27].
 > 
-> The Treasury's FAQ says bills usually go out in late December and are due January 31 [S12], but recent years ran later: 2026 bills reached owners by the end of January and were due Feb. 28, 2026 [S35]. The next bills, for the 2027 roll, are expected around late 2026 or January 2027; the City hasn't announced the due date yet.
+> The Treasury's FAQ says bills usually go out in late December and are due January 31 [S12], but recent years ran later: 2026 bills reached owners by the end of January and were due Feb. 28, 2026 [S35]. Bills for the 2027 roll should be going out about now. Check nola.gov for the due date, which hasn't been confirmed here.
 > After the due date, interest accrues at 1% per month [S34][S35], and not receiving a bill doesn't excuse a late payment [S12].
 > Pay online, by mail, or in person; options are at nola.gov/property-tax [S27]. Bills can be looked up online at nola.gov/find-tax-bill [S35].
 > SOURCES

@@ -106,8 +106,9 @@ const CASES = [
       if (c.prop) { await p.fill("#addr", c.prop); await p.click("#find button"); await pick(); await p.locator(".msg.bot").last().locator(".pick").first().click(); await p.waitForTimeout(400); }
       if (c.find) { await p.fill("#addr", c.find); await p.click("#find button"); await pick(); }
       if (c.q) { await p.fill("#q", c.q); await p.click("#ask button"); await p.waitForTimeout(600); }
-      if (c.pick !== undefined) { await pick(); text = (await p.locator(".msg.bot").last().innerText()) + "\n\n[after picking the first record]\n\n"; await p.locator(".msg.bot").last().locator(".pick").nth(c.pick).click(); await p.waitForTimeout(700); }
-      text += await p.locator(".msg.bot").last().innerText();
+      const answerText = () => p.locator(".msg.bot").last().evaluate(m => { const c = m.cloneNode(true); c.querySelectorAll(".msg-actions, .msg-more").forEach(x => x.remove()); document.body.appendChild(c); const t = c.innerText; c.remove(); return t; });
+      if (c.pick !== undefined) { await pick(); text = (await answerText()) + "\n\n[after picking the first record]\n\n"; await p.locator(".msg.bot").last().locator(".pick").nth(c.pick).click(); await p.waitForTimeout(700); }
+      text += await answerText();
     } catch (e) { text += "\n[ERROR] " + e.message; }
     const missing = (c.must || []).filter(m => !new RegExp(m, "i").test(text));
     const forbidden = (c.mustNot || []).filter(m => new RegExp(m, "i").test(text));

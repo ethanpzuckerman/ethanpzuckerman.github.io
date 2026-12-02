@@ -36,9 +36,24 @@ claim in it without notes. Edit the paper first: anything you can't explain shou
 8. **"What is the human backup?"** The hand-off note and the three tiers; which parts exist today and which are
    proposed.
 9. **"What would you do differently?"** Primary sources and a human tester from week one.
+10. **"What changed since your final draft?"** The assessment comes first; the property dashboard (map, tax history,
+    tax by levy, neighborhood vs. city, Zillow ZIP trend, similar homes, compare, official bill); a full dashboard
+    even for the 14% of parcels the data doesn't place; two new answers; Lighthouse accessibility 100 and axe 0.
+11. **"Where did the AI fail after the final draft?"** It built a dashboard you couldn't find ("I don't see anything
+    new"), the map service required a key ("API KEY REQUIRED" on every tile), the compare table marked the highest
+    value as "lowest", and it opened properties on a map instead of the assessment. Tests passed each time; looking
+    at the page caught it.
+12. **"Why doesn't it show a Zestimate?"** Zillow's ZIP-level index is in the course data; per-home estimates
+    aren't, scraping them breaks Zillow's terms, and the project's rule is never to judge one home's value.
+13. **"Is the roll's tax the bill?"** Not always: for one property the official bill's amounts differed from the
+    roll's computed $5,021.42. The site links the City's bill and says the bill wins.
+14. **"Do taxes differ by neighborhood?"** The rate barely does (131.99 vs. 132.01 mills); the median residential
+    tax runs from about $495 to about $12,559, because of values, homestead and special districts.
 
 ## Before the interview
 
-- Open the public link and run the demo once: a general question, a property lookup, "Should I appeal?"
+- Open the public link and run the demo once: a general question, a property lookup (the assessment opens first),
+  "Should I appeal?"
+- Fill in the three **[YOUR WORDS]** spaces in the reflection paper first: the interview is based on it.
 - Re-read `CLAUDE.md` §9 (the feedback and how each point was resolved).
 - Be ready to say "I don't know" in the interview too. It is the project's own rule.
