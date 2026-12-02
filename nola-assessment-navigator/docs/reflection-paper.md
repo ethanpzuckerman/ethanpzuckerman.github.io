@@ -79,10 +79,10 @@ assessment itself: market value, × 10%, assessed value, minus homestead, taxabl
 2026 tax, with the 2027 change and whether the appeal window is open. The agent could build anything I asked for,
 but it didn't know what mattered most to an owner until I told it.
 
-**It doesn't understand ordinary speech as well as it seems to.** In my 25-question test, the bot first answered
-"I don't know" to "I'm 67 and on a fixed income. Is there any break for seniors?" because the word "freeze" wasn't
-in the question. Four of the six first-run failures were like that: the bot knew the answer but didn't recognize
-the way a real person asked. All 25 pass now, but only because I wrote the questions the way owners talk.
+**It doesn't understand ordinary speech as well as it seems to.** The bot first answered "I don't know" to "I'm 67
+and on a fixed income. Is there any break for seniors?" because the word "freeze" wasn't in the question. It often
+knew the answer but didn't recognize the way a real person asked, and the simulated testers below found the same
+pattern again.
 
 **It added its own mistakes while fixing others.** The first accessibility audit found that the page downloaded
 about 6.5 MB of data the moment it loaded, to fill one example card. The agent had built that card itself. Later,
@@ -166,8 +166,8 @@ My final draft (Nov. 15) had Layers 1 and 2 working and an early Layer 3. Since 
   a section bar and a menu that follow the page.
 - **Measured quality.** Lighthouse scores 100 on accessibility, best practices and SEO; the axe scan finds zero
   accessibility problems in light and dark mode; and the page loads about 211 KB instead of 6.5 MB.
-- **Testing.** The 25-question owner test set (19 of 25 right on the first run, 25 of 25 after six fixes, still
-  25/25 on Dec. 2), 32 end-to-end checks and 22 dashboard checks all pass on the public site.
+- **Testing.** The 32 end-to-end checks, 22 dashboard checks and the simulated-tester checks all pass on the
+  public site.
 
 At the Nov. 16 demo, the main feedback was that the site should be easier to navigate. I took that seriously. The
 property dashboard now sits right under the search box instead of below the chat, the menu follows the order of the
