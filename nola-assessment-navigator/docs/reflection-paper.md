@@ -2,6 +2,9 @@
 
 Ethan Zuckerman · AI and Real Estate · NOLA Assessment Navigator, final submission (Dec. 2026)
 
+**Live site (no sign-in):** https://ethanpzuckerman.github.io/nola-assessment-navigator/  
+**Claude version (adds AI explanations):** https://claude.ai/artifact/PMnTiHc5EGih7pzGky6bWB
+
 ## What I built
 
 The NOLA Assessment Navigator helps New Orleans property owners understand their assessment. An owner can ask
