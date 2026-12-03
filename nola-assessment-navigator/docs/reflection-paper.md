@@ -103,36 +103,16 @@ guess.
 
 ## What I learned from this course
 
-**About property assessment.** Before this course I didn't know how a market value becomes a tax bill. Now I can
-walk an owner through it: fair market value, times 10% for a home (15% for commercial buildings), equals the
-assessed value; minus the $7,500 homestead exemption, equals the taxable value; times the millage, divided by 1,000,
-equals the tax. Homestead does not reduce the police and fire millages. Values are reset only in reappraisal years,
-and the 2024 values (as of Jan. 1, 2023) hold through 2027. In a reappraisal year each millage is rolled back so it
-raises the same amount, but taxing bodies can vote to roll it forward, as the City Council did on Nov. 5, 2026
-(4.039 mills). Neighborhoods pay very different amounts even though the rate is nearly the same. And the record I
-can read is not always the bill an owner receives.
-
-**About using AI in real estate.** AI is fast at the parts of real estate work that are reading, sorting and
-arithmetic: parsing a 163,000-row roll, checking every parcel's tax to the cent, comparing two years, drawing a map.
-It is weak at the parts that are judgment and trust: knowing which number matters to the person in front of you,
-knowing when a source is out of date, and knowing when to stop and send someone to a human. The useful skill is not
-prompting. It is knowing which of those two kinds of work a task is, and checking the first kind as hard as the
-second.
-
-**About the class itself.** Several features came straight from class: the instructor's comments in the Nov. 4 and
-Nov. 9 sessions led to address suggestions while typing, a downloadable property summary, using the census and
-Zillow data from the course folder, and plain-language cautions on every market answer. The grader's feedback on
-Parts 1 and 2 (the tax example, the reappraisal claim, the sign-in problem, the missing test evidence) changed how I
-work more than any tool did: since then, every fact in the instruction file records which source was actually read
-and on what date.
-
-What I'll take from the course beyond this project is the order of the work. The course had us write the
-instruction file, with its rules, sources and data notes, before we wrote any code, and at first that felt like
-paperwork. By the end it was the most important file in the project: every time the AI drifted, the fix was a
-clearer rule, not a better prompt. The in-class feedback also taught me to look at the tool from the owner's side.
-Small things like suggesting street names while someone types, or a plain caution next to a Zillow number, mattered
-more to a real person than another feature. I expect to use AI in real estate work, and I'll start the same way:
-write down what it must never do, then let it work.
+**How to use AI in real estate.** AI is good at the parts of real estate work that are reading, sorting and
+arithmetic. In this project it parsed a 163,000-row tax roll, checked every parcel's tax to the cent, compared two years
+of records, put every parcel on a map, recommended comparable homes and explained it all in plain language with
+sources. The same strengths fit everyday real estate tasks like pulling comps, working through a rent roll or
+summarizing a long document. It is weak at judgment and trust: knowing which number matters to the person in front of
+you, noticing that a source is out of date, reaching information on a website that blocks it, and knowing when to stop
+and send someone to a person. It also says wrong things in the same confident voice as right ones. So the way to use
+it is to give it clear rules first, including what it must never do; make it work from real data and sources, not
+memory; have it label what it found, what it calculated and what it is explaining; and check its work yourself, by
+reading the source and looking at the result, as hard as you would check a new analyst's.
 
 **Lessons I'll keep.**
 1. **A citation is not verification.** Did someone open the page and read the sentence?
