@@ -54,6 +54,7 @@ claim in it without notes. Edit the paper first: anything you can't explain shou
 
 - Open the public link and run the demo once: a general question, a property lookup (the assessment opens first),
   "Should I appeal?"
-- Fill in the three **[YOUR WORDS]** spaces in the reflection paper first: the interview is based on it.
+- Re-read the reflection paper closely: the interview is based on it. Be ready to say the five testers were simulated
+  (scripted profiles on the live site), what they found, and that real-owner testing is the next step.
 - Re-read `CLAUDE.md` §9 (the feedback and how each point was resolved).
 - Be ready to say "I don't know" in the interview too. It is the project's own rule.

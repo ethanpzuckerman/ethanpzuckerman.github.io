@@ -35,7 +35,7 @@ before it works.
 
 | Layer | Name | What it answers | Data | Status |
 |---|---|---|---|---|
-| 1 | **General guidance** | "How does this work?": FMV vs. assessed value, millage, exemptions, appeals, deadlines, payment, the 2027 reassessment | Curated knowledge base (`kb.js`, 35 entries) built from the sources in Section 2 | **Live** |
+| 1 | **General guidance** | "How does this work?": FMV vs. assessed value, millage, exemptions, appeals, deadlines, payment, the 2027 reassessment | Curated knowledge base (`kb.js`, 37 entries) built from the sources in Section 2 | **Live** |
 | 2 | **My property** | "What does this mean for *my* parcel?": find and confirm a parcel, then show its values, exemptions, freeze, recorded 2026/2027 tax, the next bill, the 2026 → 2027 change, and its census neighborhood | 2026 and 2027 LTC rolls (Section 3); the course's parcel → census block group crosswalk and ACS block-group data; the 2025 roll isn't available | **Live**: lookup + 21 question types, and general answers show the selected record |
 | 3 | **Market context** | "How does my parcel compare, and what has the market done?": (a) its value and 2026 → 2027 change vs. similar parcels in its area; (b) its census neighborhood; (c) Zillow's typical home value for its ZIP since the Jan. 1, 2023 valuation date; (d) the citywide sales-ratio pattern | Rolls aggregated by Subdivision × property type (`areas.json`); **outside data:** Census ACS block groups (`bg.json`) and Zillow ZHVI by ZIP (`zhvi.json`) | **Live (final)**: distributions and area figures only, never a judgment of one parcel (data rule 6) |
 

@@ -22,7 +22,7 @@ tool and doesn't give legal or tax advice.
 | File | What it is |
 |---|---|
 | `index.html`, `style.css` | The site: search, chat, property panel, dashboard, sections |
-| `kb.js` | Knowledge base: sources (S1–S42) and 35 answer entries |
+| `kb.js` | Knowledge base: sources (S1–S42) and 37 answer entries |
 | `app.js` | Matching, guardrails, date logic, lookup flow and rendering |
 | `address.js`, `lookup.js` | Address normalizing/matching and the property search |
 | `property.js` | Answers about the selected property, plus the dashboard's figures (tax by levy, neighborhood, similar properties) |
